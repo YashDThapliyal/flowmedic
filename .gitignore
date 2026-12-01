@@ -29,3 +29,6 @@ ui/tsconfig.tsbuildinfo
 
 # brainstorm mockups (local only)
 .superpowers/
+
+# agent skills lockfile (installed skills are local tooling)
+skills-lock.json

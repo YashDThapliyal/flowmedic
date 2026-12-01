@@ -68,6 +68,8 @@ A local app for the engineer who reviews the agent's work: one window with a nav
 | ![waveform and source](docs/screenshots/v3/03-waveform-source-light.png) | ![repair review](docs/screenshots/v3/04-repair-review-light.png) |
 | ![live run](docs/screenshots/v3/05-live-light.png) | ![performance](docs/screenshots/v3/07-performance-light.png) |
 
+**Correction:** in the recorded run shown here (rv32_soc_bug_014), evidence 3 wrongly says the fast-multiplier decoder (`picorv32.v:2358–2359`) is also swapped. It is not, and this SoC never builds it (`ENABLE_FAST_MUL` is off), so no check exercises that decoder; the two-line fix to the active decoder is complete.
+
 Light and dark themes follow the system setting (⌘K switches them). Every screen is in [docs/screenshots/v3/](docs/screenshots/v3/) (`make screens` regenerates them). The UI is FastAPI (`flowmedic/server/`) plus Vite, React and TypeScript (`ui/`). It never reads or serves the hidden answers or the scoring logs (tested).
 
 ## Results
