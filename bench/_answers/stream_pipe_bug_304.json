@@ -1,0 +1,165 @@
+{
+  "case_id": "stream_pipe_bug_304",
+  "category": "logic",
+  "description": "ALU SHR masks the shift amount with b[1:0], so it is wrong only when the running key has bit 2 set",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "e2e",
+  "line": 36,
+  "locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 36
+    }
+  ],
+  "mutated_snippet": "OP_SHR: result = a >> b[1:0];",
+  "noise_locations": [
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 19
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 17
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 20
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 18
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 14
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 21
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 31
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 29
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 68
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 41
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 69
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 7
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 61
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 62
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 60
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 16
+    }
+  ],
+  "noisy_of": "stream_pipe_bug_007",
+  "operator": "hard_e2e",
+  "original_snippet": "OP_SHR: result = a >> b[SW-1:0];",
+  "tier": "noisy"
+}

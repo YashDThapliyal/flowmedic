@@ -1,0 +1,17 @@
+{
+  "case_id": "fifo_bug_006",
+  "category": "synth",
+  "description": "empty has a second driver: a leftover tie-off",
+  "design": "fifo",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 27,
+  "mutated_snippet": "    assign empty = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "normal"
+}

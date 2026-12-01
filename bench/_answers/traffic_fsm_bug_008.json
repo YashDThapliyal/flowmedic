@@ -1,0 +1,16 @@
+{
+  "case_id": "traffic_fsm_bug_008",
+  "category": "logic",
+  "description": "case branches EW_GREEN and EW_YELLOW swapped",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 36,
+  "mutated_snippet": "            EW_GREEN:  if (timer == Y_LAST)           next_state = NS_GREEN;\n            EW_YELLOW: if (timer == G_LAST)           next_state = EW_YELLOW;",
+  "operator": "swap_case_branches",
+  "original_snippet": "            EW_GREEN:  if (timer == G_LAST)           next_state = EW_YELLOW;\n            EW_YELLOW: if (timer == Y_LAST)           next_state = NS_GREEN;",
+  "tier": "normal"
+}

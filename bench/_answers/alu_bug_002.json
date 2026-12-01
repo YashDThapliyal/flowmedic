@@ -1,0 +1,16 @@
+{
+  "case_id": "alu_bug_002",
+  "category": "logic",
+  "description": "operands of `{1'b0, a} - {1'b0, b}` swapped",
+  "design": "alu",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 31,
+  "mutated_snippet": "            OP_SUB: {carry, result} = {1'b0, b} - {1'b0, a};",
+  "operator": "swap_operands",
+  "original_snippet": "            OP_SUB: {carry, result} = {1'b0, a} - {1'b0, b};",
+  "tier": "normal"
+}

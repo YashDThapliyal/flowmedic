@@ -1,0 +1,235 @@
+{
+  "case_id": "rv32_soc_bug_303",
+  "category": "logic",
+  "description": "operands of `dividend - divisor` swapped",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale",
+  "line": 2499,
+  "mutated_snippet": "\t\t\t\tdividend <= divisor - dividend;",
+  "noise_locations": [
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2176
+    },
+    {
+      "file": "rtl/soc_io.v",
+      "line": 17
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2336
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 124
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2601
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 107
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 369
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 227
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2863
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2752
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2242
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 648
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2341
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 19
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2877
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 270
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 690
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 365
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 128
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2906
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2879
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 242
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 269
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2572
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2559
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2615
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1198
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 235
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1221
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 97
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2864
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 265
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 114
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2560
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2860
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 126
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 655
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 136
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 196
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2849
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2142
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2611
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 151
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 769
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2858
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2853
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 21
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2569
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2556
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2205
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 183
+    }
+  ],
+  "noisy_of": "rv32_soc_bug_013",
+  "operator": "swap_operands",
+  "original_snippet": "\t\t\t\tdividend <= dividend - divisor;",
+  "tier": "noisy"
+}

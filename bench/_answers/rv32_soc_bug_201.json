@@ -1,0 +1,22 @@
+{
+  "case_id": "rv32_soc_bug_201",
+  "category": "flow",
+  "description": "params.yaml sets the top module to picorv32 instead of rv32_soc",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint"
+  ],
+  "file": "flow/params.yaml",
+  "kind": "flow",
+  "line": 2,
+  "locations": [
+    {
+      "file": "flow/params.yaml",
+      "line": 2
+    }
+  ],
+  "mutated_snippet": "top: picorv32",
+  "operator": "hard_flow",
+  "original_snippet": "top: rv32_soc",
+  "tier": "flow"
+}

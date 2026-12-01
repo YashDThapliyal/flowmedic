@@ -1,0 +1,81 @@
+{
+  "case_id": "fifo_bug_304",
+  "category": "logic",
+  "description": "empty compares only the low count bits, so a full FIFO also looks empty",
+  "design": "fifo",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "hard",
+  "line": 26,
+  "locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 26
+    }
+  ],
+  "mutated_snippet": "assign empty = (count[AW-1:0] == {AW{1'b0}});",
+  "noise_locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 29
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 23
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 22
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 14
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 9
+    }
+  ],
+  "noisy_of": "fifo_bug_102",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "assign empty = (count == {(AW+1){1'b0}});",
+  "tier": "noisy"
+}

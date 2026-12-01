@@ -1,0 +1,8 @@
+# Build configuration read by the checks (see flowmedic/flow.py)
+top: stream_pipe
+clock: clk
+reset: rst
+params:
+  FIFO_DEPTH: 4
+defines:
+  SP_LAST_OP: 5

@@ -1,0 +1,18 @@
+{
+  "case_id": "pwm_bug_010",
+  "category": "synth",
+  "description": "pwm_out uses itself instead of en (combinational loop)",
+  "design": "pwm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 33,
+  "mutated_snippet": "    assign pwm_out      = pwm_out && (cnt < duty_q);",
+  "operator": "comb_loop",
+  "original_snippet": "    assign pwm_out      = en && (cnt < duty_q);",
+  "tier": "normal"
+}

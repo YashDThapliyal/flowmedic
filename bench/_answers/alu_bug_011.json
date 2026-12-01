@@ -1,0 +1,18 @@
+{
+  "case_id": "alu_bug_011",
+  "category": "lint",
+  "description": "missing `end`",
+  "design": "alu",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 41,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "    end",
+  "tier": "normal"
+}

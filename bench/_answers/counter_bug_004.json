@@ -1,0 +1,18 @@
+{
+  "case_id": "counter_bug_004",
+  "category": "synth",
+  "description": "wrap uses itself instead of en (combinational loop)",
+  "design": "counter",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 20,
+  "mutated_snippet": "    assign wrap = wrap && (up ? at_top : at_bottom);",
+  "operator": "comb_loop",
+  "original_snippet": "    assign wrap = en && (up ? at_top : at_bottom);",
+  "tier": "normal"
+}

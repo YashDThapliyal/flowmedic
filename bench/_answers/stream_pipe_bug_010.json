@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_010",
+  "category": "logic",
+  "description": "reset value {AW{1'b0}} changed to {AW{1'b1}}",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "e2e_mutation",
+  "line": 34,
+  "mutated_snippet": "            rd_ptr  <= {AW{1'b1}};",
+  "operator": "reset_value",
+  "original_snippet": "            rd_ptr  <= {AW{1'b0}};",
+  "tier": "e2e"
+}

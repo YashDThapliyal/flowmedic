@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_013",
+  "category": "logic",
+  "description": "operands of `dividend - divisor` swapped",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 2499,
+  "mutated_snippet": "\t\t\t\tdividend <= divisor - dividend;",
+  "operator": "swap_operands",
+  "original_snippet": "\t\t\t\tdividend <= dividend - divisor;",
+  "tier": "scale"
+}

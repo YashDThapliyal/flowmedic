@@ -1,0 +1,60 @@
+{
+  "case_id": "pwm_bug_301",
+  "category": "synth",
+  "description": "period_start has a second driver: a leftover tie-off",
+  "design": "pwm",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 35,
+  "mutated_snippet": "    assign period_start = '0;",
+  "noise_locations": [
+    {
+      "file": "rtl/pwm.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 18
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 13
+    }
+  ],
+  "noisy_of": "pwm_bug_015",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "noisy"
+}

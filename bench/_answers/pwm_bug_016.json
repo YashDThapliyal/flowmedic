@@ -1,0 +1,18 @@
+{
+  "case_id": "pwm_bug_016",
+  "category": "lint",
+  "description": "missing `end`",
+  "design": "pwm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 31,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "    end",
+  "tier": "normal"
+}

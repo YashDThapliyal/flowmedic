@@ -1,0 +1,17 @@
+{
+  "case_id": "pwm_bug_003",
+  "category": "logic",
+  "description": "blocking `=` instead of `<=` for cnt in a clocked block",
+  "design": "pwm",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 28,
+  "mutated_snippet": "            cnt = cnt + 1'b1;              // wraps to 0 after the last cycle",
+  "operator": "blocking_assign",
+  "original_snippet": "            cnt <= cnt + 1'b1;              // wraps to 0 after the last cycle",
+  "tier": "normal"
+}

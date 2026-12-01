@@ -1,0 +1,6 @@
+name: counter
+top: counter
+tb_top: counter_tb
+rtl: [rtl/counter.v]
+tb: [tb/counter_tb.v]
+tests: [reset_state, count_up, count_down, enable_hold, wrap_up, wrap_down, reset_midcount]

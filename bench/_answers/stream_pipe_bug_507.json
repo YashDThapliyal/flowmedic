@@ -1,0 +1,17 @@
+{
+  "case_id": "stream_pipe_bug_507",
+  "category": "logic",
+  "description": "blocking `=` instead of `<=` for count in a clocked block",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "e2e_mutation",
+  "line": 47,
+  "mutated_snippet": "            if (do_write && !do_read)      count = count + 1'b1;",
+  "operator": "blocking_assign",
+  "original_snippet": "            if (do_write && !do_read)      count <= count + 1'b1;",
+  "tier": "e2e"
+}

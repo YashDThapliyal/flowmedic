@@ -1,0 +1,16 @@
+{
+  "case_id": "counter_bug_009",
+  "category": "logic",
+  "description": "`- 1` changed to `+ 1`",
+  "design": "counter",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 31,
+  "mutated_snippet": "                else           count <= count + 1'b1;",
+  "operator": "inc_dec",
+  "original_snippet": "                else           count <= count - 1'b1;",
+  "tier": "normal"
+}

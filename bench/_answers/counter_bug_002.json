@@ -1,0 +1,16 @@
+{
+  "case_id": "counter_bug_002",
+  "category": "logic",
+  "description": "condition `at_top` inverted",
+  "design": "counter",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 27,
+  "mutated_snippet": "                if (!at_top) count <= {WIDTH{1'b0}};",
+  "operator": "invert_condition",
+  "original_snippet": "                if (at_top) count <= {WIDTH{1'b0}};",
+  "tier": "normal"
+}

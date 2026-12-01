@@ -1,0 +1,23 @@
+{
+  "case_id": "stream_pipe_bug_203",
+  "category": "flow",
+  "description": "params.yaml no longer defines SP_LAST_OP",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "flow/params.yaml",
+  "kind": "flow",
+  "line": 7,
+  "locations": [
+    {
+      "file": "flow/params.yaml",
+      "line": 7
+    }
+  ],
+  "mutated_snippet": "defines: {}\n",
+  "operator": "hard_flow",
+  "original_snippet": "defines:\n  SP_LAST_OP: 5\n",
+  "tier": "flow"
+}

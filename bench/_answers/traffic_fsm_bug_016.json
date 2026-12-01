@@ -1,0 +1,16 @@
+{
+  "case_id": "traffic_fsm_bug_016",
+  "category": "synth",
+  "description": "timer driven from a second always block",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 53,
+  "mutated_snippet": "\n    always @(posedge clk) begin\n        if (rst) timer <= 4'd0;\n    end",
+  "operator": "second_driver",
+  "original_snippet": "",
+  "tier": "normal"
+}

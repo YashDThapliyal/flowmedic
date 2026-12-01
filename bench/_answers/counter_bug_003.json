@@ -1,0 +1,16 @@
+{
+  "case_id": "counter_bug_003",
+  "category": "logic",
+  "description": "condition `en` inverted",
+  "design": "counter",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 25,
+  "mutated_snippet": "        end else if (!en) begin",
+  "operator": "invert_condition",
+  "original_snippet": "        end else if (en) begin",
+  "tier": "normal"
+}

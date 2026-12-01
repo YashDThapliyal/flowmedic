@@ -1,0 +1,20 @@
+{
+  "action": "fix",
+  "case_id": "uart_tx_bug_402",
+  "category": "logic",
+  "control_of": "uart_tx_bug_011",
+  "description": "blocking `=` instead of `<=` for clk_cnt in a clocked block",
+  "design": "uart_tx",
+  "escalation": null,
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "real_bug",
+  "line": 42,
+  "mutated_snippet": "            clk_cnt = bit_end ? {CW{1'b0}} : clk_cnt + 1'b1;",
+  "operator": "blocking_assign",
+  "original_snippet": "            clk_cnt <= bit_end ? {CW{1'b0}} : clk_cnt + 1'b1;",
+  "tier": "escalation"
+}

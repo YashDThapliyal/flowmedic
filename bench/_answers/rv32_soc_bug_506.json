@@ -1,0 +1,17 @@
+{
+  "case_id": "rv32_soc_bug_506",
+  "category": "logic",
+  "description": "blocking `=` instead of `<=` for reg_op2 in a clocked block",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1732,
+  "mutated_snippet": "\t\t\t\t\t\t\treg_op2 = cpuregs_rs2;",
+  "operator": "blocking_assign",
+  "original_snippet": "\t\t\t\t\t\t\treg_op2 <= cpuregs_rs2;",
+  "tier": "scale"
+}

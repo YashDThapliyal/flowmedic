@@ -1,0 +1,22 @@
+{
+  "case_id": "counter_bug_102",
+  "category": "synth",
+  "description": "wrap has a second, equivalent driver written with if/else logic operators",
+  "design": "counter",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "synth_only",
+  "line": 20,
+  "locations": [
+    {
+      "file": "rtl/counter.v",
+      "line": 20
+    }
+  ],
+  "mutated_snippet": "assign wrap = en && (up ? at_top : at_bottom);\n    assign wrap = (en & up & at_top) | (en & ~up & at_bottom);",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign wrap = en && (up ? at_top : at_bottom);",
+  "tier": "hard"
+}

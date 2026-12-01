@@ -1,0 +1,26 @@
+{
+  "case_id": "rv32_soc_bug_122",
+  "category": "logic",
+  "description": "the I/O block's output port moved to offset 0x4 (the done register's address) in two places",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/soc_io.v",
+  "kind": "two_site",
+  "line": 27,
+  "locations": [
+    {
+      "file": "rtl/soc_io.v",
+      "line": 27
+    },
+    {
+      "file": "rtl/soc_io.v",
+      "line": 28
+    }
+  ],
+  "mutated_snippet": "out_valid <= write && (addr == 4'h4);\n...\nif (write && addr == 4'h4) out_data <= wdata;",
+  "operator": "hard_two_site",
+  "original_snippet": "out_valid <= write && (addr == 4'h0);\n...\nif (write && addr == 4'h0) out_data <= wdata;",
+  "tier": "hard"
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "rv32_soc_bug_008",
+  "category": "logic",
+  "description": "I/O block decoded at 0x2xxx_xxxx and the done register moved to offset 0x8",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/rv32_soc.v",
+  "kind": "two_site",
+  "line": 42,
+  "locations": [
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 42
+    },
+    {
+      "file": "rtl/soc_io.v",
+      "line": 29
+    }
+  ],
+  "mutated_snippet": "wire sel_io  = (mem_addr[31:28] == 4'h2);\n...\nif (write && addr == 4'h8) done <= 1'b1;",
+  "operator": "hard_two_site",
+  "original_snippet": "wire sel_io  = (mem_addr[31:28] == 4'h1);\n...\nif (write && addr == 4'h4) done <= 1'b1;",
+  "tier": "scale"
+}

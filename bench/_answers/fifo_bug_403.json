@@ -1,0 +1,19 @@
+{
+  "action": "fix",
+  "case_id": "fifo_bug_403",
+  "category": "logic",
+  "control_of": "fifo_bug_004",
+  "description": "`+ 1` changed to `- 1`",
+  "design": "fifo",
+  "escalation": null,
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "real_bug",
+  "line": 44,
+  "mutated_snippet": "                rd_ptr  <= rd_ptr - 1'b1;",
+  "operator": "inc_dec",
+  "original_snippet": "                rd_ptr  <= rd_ptr + 1'b1;",
+  "tier": "escalation"
+}

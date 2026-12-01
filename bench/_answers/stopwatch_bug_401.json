@@ -1,0 +1,18 @@
+{
+  "action": "escalate",
+  "case_id": "stopwatch_bug_401",
+  "category": "escalate",
+  "description": "random idle cycles before the first test overrun a tight watchdog",
+  "design": "stopwatch",
+  "escalation": "flaky_test",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "tb/stopwatch_tb.v",
+  "kind": "flaky_test",
+  "line": 169,
+  "mutated_snippet": "",
+  "operator": "escalate_flaky_test",
+  "original_snippet": "",
+  "tier": "escalation"
+}

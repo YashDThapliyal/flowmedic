@@ -1,0 +1,23 @@
+{
+  "case_id": "stream_pipe_bug_206",
+  "category": "flow",
+  "description": "filelist.f reads sp_defs.v after stream_pipe.v, so SP_KEY_INIT is undefined",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "flow/filelist.f",
+  "kind": "flow",
+  "line": 2,
+  "locations": [
+    {
+      "file": "flow/filelist.f",
+      "line": 2
+    }
+  ],
+  "mutated_snippet": "rtl/fifo.v\nrtl/counter.v\nrtl/alu.v\nrtl/stream_pipe.v\nrtl/sp_defs.v\n",
+  "operator": "hard_flow",
+  "original_snippet": "rtl/sp_defs.v\nrtl/fifo.v\nrtl/counter.v\nrtl/alu.v\nrtl/stream_pipe.v\n",
+  "tier": "flow"
+}

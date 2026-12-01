@@ -1,0 +1,17 @@
+{
+  "case_id": "pwm_bug_006",
+  "category": "lint",
+  "description": "signal duty_q misspelled as dtuy_q",
+  "design": "pwm",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 26,
+  "mutated_snippet": "            dtuy_q <= duty;",
+  "operator": "misspell_signal",
+  "original_snippet": "            duty_q <= duty;",
+  "tier": "normal"
+}

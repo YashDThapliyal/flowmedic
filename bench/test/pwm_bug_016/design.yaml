@@ -1,0 +1,6 @@
+name: pwm
+top: pwm
+tb_top: pwm_tb
+rtl: [rtl/pwm.v]
+tb: [tb/pwm_tb.v]
+tests: [reset_state, duty_zero, duty_quarter, duty_max, period_start, duty_change_next_period, disable]

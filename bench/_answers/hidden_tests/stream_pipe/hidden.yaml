@@ -1,0 +1,3 @@
+tb_top: stream_pipe_hidden_tb
+tb: [stream_pipe_hidden_tb.v]
+tests: [hidden_long_random, hidden_heavy_backpressure, hidden_sparse]

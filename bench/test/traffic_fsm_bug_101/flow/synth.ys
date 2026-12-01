@@ -1,0 +1,8 @@
+# Yosys synthesis script for the synth check
+read_verilog -sv rtl/traffic_fsm.v
+hierarchy -check -top traffic_fsm
+proc
+check -assert
+synth -top traffic_fsm
+check -assert
+stat

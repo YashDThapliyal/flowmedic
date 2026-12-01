@@ -1,0 +1,16 @@
+{
+  "case_id": "counter_bug_013",
+  "category": "synth",
+  "description": "count driven from a second always block",
+  "design": "counter",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 35,
+  "mutated_snippet": "\n    always @(posedge clk) begin\n        if (rst) count <= {WIDTH{1'b0}};\n    end",
+  "operator": "second_driver",
+  "original_snippet": "",
+  "tier": "normal"
+}

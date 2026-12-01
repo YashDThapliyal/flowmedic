@@ -1,0 +1,22 @@
+{
+  "case_id": "stream_pipe_bug_012",
+  "category": "logic",
+  "description": "FIFO empty compares only the low count bits, so a full input FIFO looks empty and the stream stalls",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "e2e",
+  "line": 26,
+  "locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 26
+    }
+  ],
+  "mutated_snippet": "assign empty = (count[AW-1:0] == {AW{1'b0}});",
+  "operator": "hard_e2e",
+  "original_snippet": "assign empty = (count == {(AW+1){1'b0}});",
+  "tier": "e2e"
+}

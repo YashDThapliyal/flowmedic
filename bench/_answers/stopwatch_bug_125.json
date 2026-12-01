@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_125",
+  "category": "synth",
+  "description": "bcd_digit carry has a second, equivalent driver",
+  "design": "stopwatch",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/bcd_digit.v",
+  "kind": "synth_only",
+  "line": 14,
+  "locations": [
+    {
+      "file": "rtl/bcd_digit.v",
+      "line": 14
+    }
+  ],
+  "mutated_snippet": "assign carry = inc && (digit == TOP);\n    assign carry = inc & (digit == TOP);",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign carry = inc && (digit == TOP);",
+  "tier": "hard"
+}

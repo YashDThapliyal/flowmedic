@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_001",
+  "category": "logic",
+  "description": "condition `at_top` inverted",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "e2e_mutation",
+  "line": 27,
+  "mutated_snippet": "                if (!at_top) count <= {WIDTH{1'b0}};",
+  "operator": "invert_condition",
+  "original_snippet": "                if (at_top) count <= {WIDTH{1'b0}};",
+  "tier": "e2e"
+}

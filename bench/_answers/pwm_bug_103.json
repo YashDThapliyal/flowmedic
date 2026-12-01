@@ -1,0 +1,22 @@
+{
+  "case_id": "pwm_bug_103",
+  "category": "logic",
+  "description": "duty_q resets to all ones; visible only if the PWM is enabled right after reset",
+  "design": "pwm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "subtle_logic",
+  "line": 22,
+  "locations": [
+    {
+      "file": "rtl/pwm.v",
+      "line": 22
+    }
+  ],
+  "mutated_snippet": "            cnt    <= {WIDTH{1'b0}};\n            duty_q <= {WIDTH{1'b1}};\n        end else if (!en)",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "            cnt    <= {WIDTH{1'b0}};\n            duty_q <= {WIDTH{1'b0}};\n        end else if (!en)",
+  "tier": "hard"
+}

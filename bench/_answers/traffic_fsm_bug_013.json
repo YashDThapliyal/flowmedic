@@ -1,0 +1,16 @@
+{
+  "case_id": "traffic_fsm_bug_013",
+  "category": "logic",
+  "description": "`+ 1` changed to `- 1`",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 50,
+  "mutated_snippet": "            else if (timer != G_LAST) timer <= timer - 1'b1;",
+  "operator": "inc_dec",
+  "original_snippet": "            else if (timer != G_LAST) timer <= timer + 1'b1;",
+  "tier": "normal"
+}

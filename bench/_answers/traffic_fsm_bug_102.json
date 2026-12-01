@@ -1,0 +1,26 @@
+{
+  "case_id": "traffic_fsm_bug_102",
+  "category": "logic",
+  "description": "green and yellow phase lengths swapped (EW green ends at Y_LAST, NS yellow at G_LAST)",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "two_site",
+  "line": 36,
+  "locations": [
+    {
+      "file": "rtl/traffic_fsm.v",
+      "line": 36
+    },
+    {
+      "file": "rtl/traffic_fsm.v",
+      "line": 35
+    }
+  ],
+  "mutated_snippet": "EW_GREEN:  if (timer == Y_LAST)\n...\nNS_YELLOW: if (timer == G_LAST)",
+  "operator": "hard_two_site",
+  "original_snippet": "EW_GREEN:  if (timer == G_LAST)\n...\nNS_YELLOW: if (timer == Y_LAST)",
+  "tier": "hard"
+}

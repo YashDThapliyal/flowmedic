@@ -1,0 +1,22 @@
+{
+  "case_id": "rv32_soc_bug_010",
+  "category": "logic",
+  "description": "RAM byte lane 1 stores the wrong byte of wdata (wdata[7:0] instead of wdata[15:8])",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/soc_ram.v",
+  "kind": "cross_module",
+  "line": 23,
+  "locations": [
+    {
+      "file": "rtl/soc_ram.v",
+      "line": 23
+    }
+  ],
+  "mutated_snippet": "if (wstrb[1]) mem[addr][15: 8] <= wdata[ 7: 0];",
+  "operator": "hard_cross_module",
+  "original_snippet": "if (wstrb[1]) mem[addr][15: 8] <= wdata[15: 8];",
+  "tier": "scale"
+}

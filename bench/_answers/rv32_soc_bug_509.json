@@ -1,0 +1,17 @@
+{
+  "case_id": "rv32_soc_bug_509",
+  "category": "lint",
+  "description": "signal latched_stalu misspelled as ltached_stalu",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1530,
+  "mutated_snippet": "\t\t\t\tltached_stalu <= 0;",
+  "operator": "misspell_signal",
+  "original_snippet": "\t\t\t\tlatched_stalu <= 0;",
+  "tier": "scale"
+}

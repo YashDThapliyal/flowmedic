@@ -1,0 +1,17 @@
+{
+  "case_id": "counter_bug_010",
+  "category": "synth",
+  "description": "wrap has a second driver: a leftover tie-off",
+  "design": "counter",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 21,
+  "mutated_snippet": "    assign wrap = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "normal"
+}

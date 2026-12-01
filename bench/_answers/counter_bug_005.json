@@ -1,0 +1,18 @@
+{
+  "case_id": "counter_bug_005",
+  "category": "lint",
+  "description": "missing `end`",
+  "design": "counter",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 32,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "            end",
+  "tier": "normal"
+}

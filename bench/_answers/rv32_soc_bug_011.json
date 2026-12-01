@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_011",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 877,
+  "mutated_snippet": "\t\t\tis_alu_reg_imm               <= mem_rdata_latched[6:0] != 7'b0010011;",
+  "operator": "equality_op",
+  "original_snippet": "\t\t\tis_alu_reg_imm               <= mem_rdata_latched[6:0] == 7'b0010011;",
+  "tier": "scale"
+}

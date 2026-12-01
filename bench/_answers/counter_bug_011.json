@@ -1,0 +1,16 @@
+{
+  "case_id": "counter_bug_011",
+  "category": "logic",
+  "description": "reset value {WIDTH{1'b0}} changed to {WIDTH{1'b1}}",
+  "design": "counter",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 24,
+  "mutated_snippet": "            count <= {WIDTH{1'b1}};",
+  "operator": "reset_value",
+  "original_snippet": "            count <= {WIDTH{1'b0}};",
+  "tier": "normal"
+}

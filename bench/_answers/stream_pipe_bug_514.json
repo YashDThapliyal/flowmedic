@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_514",
+  "category": "logic",
+  "description": "condition `!f_empty && slot_free` inverted",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "e2e_mutation",
+  "line": 90,
+  "mutated_snippet": "            end else if (!(!f_empty && slot_free)) begin",
+  "operator": "invert_condition",
+  "original_snippet": "            end else if (!f_empty && slot_free) begin",
+  "tier": "e2e"
+}

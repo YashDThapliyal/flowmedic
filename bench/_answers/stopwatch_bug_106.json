@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_106",
+  "category": "logic",
+  "description": "prescaler ticks one cycle early in its period (compares against LAST - 1)",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/prescaler.v",
+  "kind": "cross_module",
+  "line": 17,
+  "locations": [
+    {
+      "file": "rtl/prescaler.v",
+      "line": 17
+    }
+  ],
+  "mutated_snippet": "assign tick = en && (cnt == LAST - 1'b1);",
+  "operator": "hard_cross_module",
+  "original_snippet": "assign tick = en && (cnt == LAST);",
+  "tier": "hard"
+}

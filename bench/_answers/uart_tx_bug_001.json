@@ -1,0 +1,16 @@
+{
+  "case_id": "uart_tx_bug_001",
+  "category": "logic",
+  "description": "`+ 1` changed to `- 1`",
+  "design": "uart_tx",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 65,
+  "mutated_snippet": "                        bit_idx <= bit_idx - 1'b1;",
+  "operator": "inc_dec",
+  "original_snippet": "                        bit_idx <= bit_idx + 1'b1;",
+  "tier": "normal"
+}

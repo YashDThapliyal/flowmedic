@@ -1,0 +1,22 @@
+{
+  "case_id": "traffic_fsm_bug_101",
+  "category": "logic",
+  "description": "phase timer resets to 2, so only the first green after reset is 2 cycles short",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "subtle_logic",
+  "line": 45,
+  "locations": [
+    {
+      "file": "rtl/traffic_fsm.v",
+      "line": 45
+    }
+  ],
+  "mutated_snippet": "state <= NS_GREEN;\n            timer <= 4'd2;",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "state <= NS_GREEN;\n            timer <= 4'd0;",
+  "tier": "hard"
+}

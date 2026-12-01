@@ -1,0 +1,71 @@
+{
+  "case_id": "uart_tx_bug_301",
+  "category": "synth",
+  "description": "state driven from a second always block",
+  "design": "uart_tx",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 76,
+  "mutated_snippet": "\n    always @(posedge clk) begin\n        if (rst) state <= IDLE;\n    end",
+  "noise_locations": [
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 24
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 25
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 27
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 7
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 30
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 26
+    }
+  ],
+  "noisy_of": "uart_tx_bug_005",
+  "operator": "second_driver",
+  "original_snippet": "",
+  "tier": "noisy"
+}

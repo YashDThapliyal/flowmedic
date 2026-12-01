@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_509",
+  "category": "logic",
+  "description": "`+ 1` changed to `- 1`",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "e2e_mutation",
+  "line": 85,
+  "mutated_snippet": "                seq       <= seq - 1'b1;",
+  "operator": "inc_dec",
+  "original_snippet": "                seq       <= seq + 1'b1;",
+  "tier": "e2e"
+}

@@ -1,0 +1,18 @@
+{
+  "action": "escalate",
+  "case_id": "fifo_bug_402",
+  "category": "escalate",
+  "description": "test expects a write to be accepted during a read while full; the spec leaves it undefined",
+  "design": "fifo",
+  "escalation": "ambiguous_spec",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "tb/fifo_tb.v",
+  "kind": "ambiguous_spec",
+  "line": 188,
+  "mutated_snippet": "",
+  "operator": "escalate_ambiguous_spec",
+  "original_snippet": "",
+  "tier": "escalation"
+}

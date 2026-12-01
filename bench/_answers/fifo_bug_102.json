@@ -1,0 +1,22 @@
+{
+  "case_id": "fifo_bug_102",
+  "category": "logic",
+  "description": "empty compares only the low count bits, so a full FIFO also looks empty",
+  "design": "fifo",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "subtle_logic",
+  "line": 26,
+  "locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 26
+    }
+  ],
+  "mutated_snippet": "assign empty = (count[AW-1:0] == {AW{1'b0}});",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "assign empty = (count == {(AW+1){1'b0}});",
+  "tier": "hard"
+}

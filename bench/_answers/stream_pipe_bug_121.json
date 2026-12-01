@@ -1,0 +1,22 @@
+{
+  "case_id": "stream_pipe_bug_121",
+  "category": "logic",
+  "description": "the op-sequence counter wraps to 1 instead of 0, so ADD is skipped after the first round",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "cross_module",
+  "line": 27,
+  "locations": [
+    {
+      "file": "rtl/counter.v",
+      "line": 27
+    }
+  ],
+  "mutated_snippet": "if (at_top) count <= {{(WIDTH-1){1'b0}}, 1'b1};",
+  "operator": "hard_cross_module",
+  "original_snippet": "if (at_top) count <= {WIDTH{1'b0}};",
+  "tier": "hard"
+}

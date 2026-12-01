@@ -1,0 +1,16 @@
+{
+  "case_id": "uart_tx_bug_007",
+  "category": "logic",
+  "description": "condition `start` inverted",
+  "design": "uart_tx",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 47,
+  "mutated_snippet": "                    if (!start) begin",
+  "operator": "invert_condition",
+  "original_snippet": "                    if (start) begin",
+  "tier": "normal"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "pwm_bug_005",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "pwm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 34,
+  "mutated_snippet": "    assign period_start = en && (cnt != {WIDTH{1'b0}});",
+  "operator": "equality_op",
+  "original_snippet": "    assign period_start = en && (cnt == {WIDTH{1'b0}});",
+  "tier": "normal"
+}

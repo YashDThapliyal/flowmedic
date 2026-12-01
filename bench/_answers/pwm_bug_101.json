@@ -1,0 +1,26 @@
+{
+  "case_id": "pwm_bug_101",
+  "category": "logic",
+  "description": "output high for duty+1 cycles (<= instead of <), and period_start marks the last cycle",
+  "design": "pwm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "two_site",
+  "line": 33,
+  "locations": [
+    {
+      "file": "rtl/pwm.v",
+      "line": 33
+    },
+    {
+      "file": "rtl/pwm.v",
+      "line": 34
+    }
+  ],
+  "mutated_snippet": "assign pwm_out      = en && (cnt <= duty_q);\n...\nassign period_start = en && last_cycle;",
+  "operator": "hard_two_site",
+  "original_snippet": "assign pwm_out      = en && (cnt < duty_q);\n...\nassign period_start = en && (cnt == {WIDTH{1'b0}});",
+  "tier": "hard"
+}

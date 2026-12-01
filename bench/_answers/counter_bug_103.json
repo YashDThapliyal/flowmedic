@@ -1,0 +1,22 @@
+{
+  "case_id": "counter_bug_103",
+  "category": "logic",
+  "description": "down-wrap reloads MAX-1 instead of MAX (off by one only at wraparound)",
+  "design": "counter",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "subtle_logic",
+  "line": 30,
+  "locations": [
+    {
+      "file": "rtl/counter.v",
+      "line": 30
+    }
+  ],
+  "mutated_snippet": "if (at_bottom) count <= TOP - 1'b1;",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "if (at_bottom) count <= TOP;",
+  "tier": "hard"
+}

@@ -1,0 +1,3 @@
+tb_top: traffic_fsm_hidden_tb
+tb: [traffic_fsm_hidden_tb.v]
+tests: [hidden_random, hidden_busy_road]

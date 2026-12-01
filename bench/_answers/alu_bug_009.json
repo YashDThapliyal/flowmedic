@@ -1,0 +1,18 @@
+{
+  "case_id": "alu_bug_009",
+  "category": "synth",
+  "description": "default assignment `carry  = 1'b0;` removed from combinational block",
+  "design": "alu",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 28,
+  "mutated_snippet": "",
+  "operator": "remove_default",
+  "original_snippet": "        carry  = 1'b0;",
+  "tier": "normal"
+}

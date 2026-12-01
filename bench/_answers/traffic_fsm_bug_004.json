@@ -1,0 +1,16 @@
+{
+  "case_id": "traffic_fsm_bug_004",
+  "category": "logic",
+  "description": "reset value NS_GREEN changed to NS_YELLOW",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 45,
+  "mutated_snippet": "            state <= NS_YELLOW;",
+  "operator": "reset_value",
+  "original_snippet": "            state <= NS_GREEN;",
+  "tier": "normal"
+}

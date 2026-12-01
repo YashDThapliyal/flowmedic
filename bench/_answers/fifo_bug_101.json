@@ -1,0 +1,26 @@
+{
+  "case_id": "fifo_bug_101",
+  "category": "logic",
+  "description": "full asserts one entry early, and reads are no longer blocked when empty",
+  "design": "fifo",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "two_site",
+  "line": 25,
+  "locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 25
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 29
+    }
+  ],
+  "mutated_snippet": "assign full  = (count == DEPTH_V - 1'b1);\n...\nwire do_read  = rd_en;",
+  "operator": "hard_two_site",
+  "original_snippet": "assign full  = (count == DEPTH_V);\n...\nwire do_read  = rd_en && !empty;",
+  "tier": "hard"
+}

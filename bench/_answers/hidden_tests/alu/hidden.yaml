@@ -1,0 +1,3 @@
+tb_top: alu_hidden_tb
+tb: [alu_hidden_tb.v]
+tests: [hidden_random, hidden_boundaries]

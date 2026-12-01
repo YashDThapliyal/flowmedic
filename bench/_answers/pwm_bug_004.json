@@ -1,0 +1,16 @@
+{
+  "case_id": "pwm_bug_004",
+  "category": "logic",
+  "description": "reset value {WIDTH{1'b0}} changed to {WIDTH{1'b1}}",
+  "design": "pwm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 23,
+  "mutated_snippet": "            duty_q <= {WIDTH{1'b1}};",
+  "operator": "reset_value",
+  "original_snippet": "            duty_q <= {WIDTH{1'b0}};",
+  "tier": "normal"
+}

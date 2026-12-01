@@ -1,0 +1,273 @@
+{
+  "case_id": "rv32_soc_bug_306",
+  "category": "flow",
+  "description": "params.yaml names the reset rst, but the SoC's reset port is resetn",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint"
+  ],
+  "file": "flow/params.yaml",
+  "kind": "flow",
+  "line": 4,
+  "locations": [
+    {
+      "file": "flow/params.yaml",
+      "line": 4
+    }
+  ],
+  "mutated_snippet": "reset: rst",
+  "noise_locations": [
+    {
+      "file": "rtl/picorv32.v",
+      "line": 360
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 154
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2900
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2875
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2461
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1222
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2563
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 764
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2341
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 130
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2459
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 673
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1370
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2895
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2245
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2214
+    },
+    {
+      "file": "rtl/soc_io.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 649
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2428
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 362
+    },
+    {
+      "file": "rtl/soc_io.v",
+      "line": 14
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 183
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2906
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 247
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2430
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 240
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 664
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2181
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 148
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 762
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 7
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 111
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 42
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1374
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 129
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 147
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2544
+    },
+    {
+      "file": "rtl/soc_ram.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2873
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 230
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2329
+    },
+    {
+      "file": "rtl/soc_ram.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2218
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2868
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2332
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2741
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2894
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 259
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2425
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2462
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1219
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1306
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 189
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2764
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2872
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 270
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2903
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 237
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 132
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2899
+    }
+  ],
+  "noisy_of": "rv32_soc_bug_204",
+  "operator": "hard_flow",
+  "original_snippet": "reset: resetn",
+  "tier": "noisy"
+}

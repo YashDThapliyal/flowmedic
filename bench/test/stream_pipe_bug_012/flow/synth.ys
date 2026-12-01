@@ -1,0 +1,9 @@
+# Yosys synthesis script for the synth check
+read_verilog -sv -DSP_LAST_OP=5 rtl/sp_defs.v rtl/fifo.v rtl/counter.v rtl/alu.v rtl/stream_pipe.v
+chparam -set FIFO_DEPTH 4 stream_pipe
+hierarchy -check -top stream_pipe
+proc
+check -assert
+synth -top stream_pipe
+check -assert
+stat

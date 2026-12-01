@@ -1,0 +1,17 @@
+{
+  "case_id": "fifo_bug_016",
+  "category": "logic",
+  "description": "blocking `=` instead of `<=` for wr_ptr in a clocked block",
+  "design": "fifo",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 40,
+  "mutated_snippet": "                wr_ptr      = wr_ptr + 1'b1;   // wraps naturally (DEPTH is a power of two)",
+  "operator": "blocking_assign",
+  "original_snippet": "                wr_ptr      <= wr_ptr + 1'b1;   // wraps naturally (DEPTH is a power of two)",
+  "tier": "normal"
+}

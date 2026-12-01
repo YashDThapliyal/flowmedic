@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_001",
+  "category": "lint",
+  "description": "signal mem_do_rinst misspelled as mme_do_rinst",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 632,
+  "mutated_snippet": "\t\t\t\t\tif (mme_do_rinst) begin",
+  "operator": "misspell_signal",
+  "original_snippet": "\t\t\t\t\tif (mem_do_rinst) begin",
+  "tier": "scale"
+}

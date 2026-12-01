@@ -1,0 +1,17 @@
+{
+  "case_id": "fifo_bug_002",
+  "category": "lint",
+  "description": "signal count misspelled as cuont",
+  "design": "fifo",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 25,
+  "mutated_snippet": "    assign full  = (cuont == DEPTH_V);",
+  "operator": "misspell_signal",
+  "original_snippet": "    assign full  = (count == DEPTH_V);",
+  "tier": "normal"
+}

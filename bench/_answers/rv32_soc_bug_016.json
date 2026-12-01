@@ -1,0 +1,17 @@
+{
+  "case_id": "rv32_soc_bug_016",
+  "category": "synth",
+  "description": "pcpi_rs2 has a second driver: a leftover tie-off",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 193,
+  "mutated_snippet": "\tassign pcpi_rs2 = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "scale"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "uart_tx_bug_009",
+  "category": "synth",
+  "description": "done driven from a second always block",
+  "design": "uart_tx",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 76,
+  "mutated_snippet": "\n    always @(posedge clk) begin\n        if (rst) done <= 1'b0;\n    end",
+  "operator": "second_driver",
+  "original_snippet": "",
+  "tier": "normal"
+}

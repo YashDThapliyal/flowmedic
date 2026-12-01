@@ -1,0 +1,18 @@
+{
+  "case_id": "traffic_fsm_bug_005",
+  "category": "lint",
+  "description": "missing `endcase`",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 39,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "        endcase",
+  "tier": "normal"
+}

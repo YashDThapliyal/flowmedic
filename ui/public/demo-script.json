@@ -1,0 +1,37 @@
+{
+  "title": "FlowMedic in three minutes",
+  "steps": [
+    {
+      "path": "/?scope=recent",
+      "caption": "Morning: the queue shows what failed overnight. Regressions and new failure signatures come first."
+    },
+    {
+      "path": "/run/rv32_soc_bug_014-20261124-074806-c1a2?play=1&map=1",
+      "caption": "A bug deep in a 3,000-line RISC-V core. Pip works through it in replay while the system map lights up: it runs the failing test, reads, and probes the multiplier handshake."
+    },
+    {
+      "path": "/run/rv32_soc_bug_014-20261124-074806-c1a2?tab=graph",
+      "caption": "The graph tab: the agent's path through the driver chain, ending at the multiplier decode it fixed (in red)."
+    },
+    {
+      "path": "/run/rv32_soc_bug_014-20261124-074806-c1a2?tab=wave",
+      "caption": "The waveform at the moment it went wrong: MULHSU writes 0x2 at cycle 2496 where 0xffffffff was expected. The testbench only checked it at cycle 5700; FlowMedic re-simulates to find the cycle."
+    },
+    {
+      "path": "/run/rv32_soc_bug_014-20261124-074806-c1a2?tab=source&at=end",
+      "caption": "Diagnosis and review gate: reproduced, verified, testbench untouched, and a Not verified list that is never empty."
+    },
+    {
+      "path": "/compare/rv32_soc_bug_014?model=gpt-6.2-sol",
+      "caption": "Same case, one-shot with a 24k-token context: the core file was left out of the prompt, and it fails."
+    },
+    {
+      "path": "/results",
+      "caption": "Results by tier, each with n and a 95% interval: across 161 test cases, the cheap model with the harness matches the frontier model's one-shot fix rate within error bars, at 5-14x lower cost."
+    },
+    {
+      "path": "/showcase",
+      "caption": "FlowMedic. Evidence first, and every fix shows its work."
+    }
+  ]
+}

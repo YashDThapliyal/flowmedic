@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_124",
+  "category": "logic",
+  "description": "the prescaler keeps counting after a pause until it reaches 0, so pausing loses the phase",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/prescaler.v",
+  "kind": "subtle_logic",
+  "line": 22,
+  "locations": [
+    {
+      "file": "rtl/prescaler.v",
+      "line": 22
+    }
+  ],
+  "mutated_snippet": "        else if (en || cnt != {W{1'b0}})\n",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "        else if (en)\n",
+  "tier": "hard"
+}

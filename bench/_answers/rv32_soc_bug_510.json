@@ -1,0 +1,17 @@
+{
+  "case_id": "rv32_soc_bug_510",
+  "category": "lint",
+  "description": "signal reg_op1 misspelled as rge_op1",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1698,
+  "mutated_snippet": "\t\t\t\t\t\trge_op1 <= cpuregs_rs1;",
+  "operator": "misspell_signal",
+  "original_snippet": "\t\t\t\t\t\treg_op1 <= cpuregs_rs1;",
+  "tier": "scale"
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "stream_pipe_bug_123",
+  "category": "synth",
+  "description": "in_ready has a second, equivalent driver",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "synth_only",
+  "line": 37,
+  "locations": [
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 37
+    }
+  ],
+  "mutated_snippet": "assign in_ready = !f_full;\n    assign in_ready = ~f_full;",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign in_ready = !f_full;",
+  "tier": "hard"
+}

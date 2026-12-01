@@ -1,0 +1,17 @@
+{
+  "case_id": "pwm_bug_001",
+  "category": "lint",
+  "description": "declared width [WIDTH-1:0] shrunk to [WIDTH-2:0]",
+  "design": "pwm",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 16,
+  "mutated_snippet": "    reg [WIDTH-2:0] duty_q;   // duty value used for the current period",
+  "operator": "width_change",
+  "original_snippet": "    reg [WIDTH-1:0] duty_q;   // duty value used for the current period",
+  "tier": "normal"
+}

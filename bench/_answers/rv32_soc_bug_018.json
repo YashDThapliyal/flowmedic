@@ -1,0 +1,22 @@
+{
+  "case_id": "rv32_soc_bug_018",
+  "category": "synth",
+  "description": "mem_ready has a second, equivalent driver left from a refactor",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/rv32_soc.v",
+  "kind": "synth_only",
+  "line": 58,
+  "locations": [
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 58
+    }
+  ],
+  "mutated_snippet": "assign mem_ready = ram_ready || io_ready;\n    assign mem_ready = io_ready | ram_ready;",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign mem_ready = ram_ready || io_ready;",
+  "tier": "scale"
+}

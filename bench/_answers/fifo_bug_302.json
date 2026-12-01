@@ -1,0 +1,76 @@
+{
+  "case_id": "fifo_bug_302",
+  "category": "synth",
+  "description": "full has a second driver: a leftover tie-off",
+  "design": "fifo",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 26,
+  "mutated_snippet": "    assign full = '0;",
+  "noise_locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 22
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 23
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 14
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 29
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 30
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 12
+    }
+  ],
+  "noisy_of": "fifo_bug_010",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "noisy"
+}

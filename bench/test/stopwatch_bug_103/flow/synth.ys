@@ -1,0 +1,8 @@
+# Yosys synthesis script for the synth check
+read_verilog -sv rtl/prescaler.v rtl/bcd_digit.v rtl/stopwatch.v
+hierarchy -check -top stopwatch
+proc
+check -assert
+synth -top stopwatch
+check -assert
+stat

@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_014",
+  "category": "logic",
+  "description": "case branches 3'b010 and 3'b011 swapped",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 2231,
+  "mutated_snippet": "\t\t\t\t3'b010: instr_mulhu <= 1;\n\t\t\t\t3'b011: instr_mulhsu <= 1;",
+  "operator": "swap_case_branches",
+  "original_snippet": "\t\t\t\t3'b010: instr_mulhsu <= 1;\n\t\t\t\t3'b011: instr_mulhu <= 1;",
+  "tier": "scale"
+}

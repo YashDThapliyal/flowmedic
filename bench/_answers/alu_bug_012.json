@@ -1,0 +1,16 @@
+{
+  "case_id": "alu_bug_012",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "alu",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 43,
+  "mutated_snippet": "    assign zero = (result != {WIDTH{1'b0}});",
+  "operator": "equality_op",
+  "original_snippet": "    assign zero = (result == {WIDTH{1'b0}});",
+  "tier": "normal"
+}

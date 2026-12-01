@@ -1,0 +1,17 @@
+{
+  "case_id": "fifo_bug_009",
+  "category": "lint",
+  "description": "signal rd_ptr misspelled as rd_tpr",
+  "design": "fifo",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 34,
+  "mutated_snippet": "            rd_tpr  <= {AW{1'b0}};",
+  "operator": "misspell_signal",
+  "original_snippet": "            rd_ptr  <= {AW{1'b0}};",
+  "tier": "normal"
+}

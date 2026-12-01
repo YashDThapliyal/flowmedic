@@ -1,0 +1,16 @@
+{
+  "case_id": "uart_tx_bug_003",
+  "category": "logic",
+  "description": "reset value 1'b0 changed to 1'b1",
+  "design": "uart_tx",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 39,
+  "mutated_snippet": "            done    <= 1'b1;",
+  "operator": "reset_value",
+  "original_snippet": "            done    <= 1'b0;",
+  "tier": "normal"
+}

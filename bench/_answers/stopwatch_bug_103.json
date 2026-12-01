@@ -1,0 +1,26 @@
+{
+  "case_id": "stopwatch_bug_103",
+  "category": "logic",
+  "description": "tens digit configured as MAX 9 and the ones digit as MAX 5",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stopwatch.v",
+  "kind": "two_site",
+  "line": 23,
+  "locations": [
+    {
+      "file": "rtl/stopwatch.v",
+      "line": 23
+    },
+    {
+      "file": "rtl/stopwatch.v",
+      "line": 27
+    }
+  ],
+  "mutated_snippet": "bcd_digit #(.MAX(5)) u_ones\n...\nbcd_digit #(.MAX(9)) u_tens",
+  "operator": "hard_two_site",
+  "original_snippet": "bcd_digit #(.MAX(9)) u_ones\n...\nbcd_digit #(.MAX(5)) u_tens",
+  "tier": "hard"
+}

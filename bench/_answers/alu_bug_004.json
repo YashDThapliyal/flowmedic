@@ -1,0 +1,17 @@
+{
+  "case_id": "alu_bug_004",
+  "category": "synth",
+  "description": "zero has a second driver: a leftover tie-off",
+  "design": "alu",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 44,
+  "mutated_snippet": "    assign zero = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "normal"
+}

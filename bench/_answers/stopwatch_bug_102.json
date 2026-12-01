@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_102",
+  "category": "logic",
+  "description": "prescaler counts even while paused (enable dropped from the counter)",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/prescaler.v",
+  "kind": "cross_module",
+  "line": 22,
+  "locations": [
+    {
+      "file": "rtl/prescaler.v",
+      "line": 22
+    }
+  ],
+  "mutated_snippet": "        else\n            cnt <=",
+  "operator": "hard_cross_module",
+  "original_snippet": "        else if (en)\n            cnt <=",
+  "tier": "hard"
+}

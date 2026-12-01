@@ -1,0 +1,17 @@
+{
+  "case_id": "rv32_soc_bug_511",
+  "category": "lint",
+  "description": "signal latched_is_lb misspelled as ltached_is_lb",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1534,
+  "mutated_snippet": "\t\t\t\tltached_is_lb <= 0;",
+  "operator": "misspell_signal",
+  "original_snippet": "\t\t\t\tlatched_is_lb <= 0;",
+  "tier": "scale"
+}

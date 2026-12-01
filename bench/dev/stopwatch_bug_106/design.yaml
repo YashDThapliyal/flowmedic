@@ -1,0 +1,6 @@
+name: stopwatch
+top: stopwatch
+tb_top: stopwatch_tb
+rtl: [rtl/prescaler.v, rtl/bcd_digit.v, rtl/stopwatch.v]
+tb: [tb/stopwatch_tb.v]
+tests: [reset_state, counts_seconds, ones_rollover, minute_rollover, pause_holds, pause_keeps_phase, clear]

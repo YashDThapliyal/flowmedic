@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_107",
+  "category": "logic",
+  "description": "bcd_digit carry ignores inc, so the next digit advances every cycle the digit sits at MAX",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/bcd_digit.v",
+  "kind": "cross_module",
+  "line": 14,
+  "locations": [
+    {
+      "file": "rtl/bcd_digit.v",
+      "line": 14
+    }
+  ],
+  "mutated_snippet": "assign carry = (digit == TOP);",
+  "operator": "hard_cross_module",
+  "original_snippet": "assign carry = inc && (digit == TOP);",
+  "tier": "hard"
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "rv32_soc_bug_512",
+  "category": "synth",
+  "description": "mem_xfer has a second driver: a leftover tie-off",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 374,
+  "mutated_snippet": "\tassign mem_xfer = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "scale"
+}

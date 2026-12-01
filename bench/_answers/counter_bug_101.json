@@ -1,0 +1,26 @@
+{
+  "case_id": "counter_bug_101",
+  "category": "logic",
+  "description": "down-wrap goes to all ones instead of MAX, and wrap flag uses the wrong direction",
+  "design": "counter",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "two_site",
+  "line": 30,
+  "locations": [
+    {
+      "file": "rtl/counter.v",
+      "line": 30
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 20
+    }
+  ],
+  "mutated_snippet": "if (at_bottom) count <= {WIDTH{1'b1}};\n...\nassign wrap = en && (up ? at_bottom : at_top);",
+  "operator": "hard_two_site",
+  "original_snippet": "if (at_bottom) count <= TOP;\n...\nassign wrap = en && (up ? at_top : at_bottom);",
+  "tier": "hard"
+}

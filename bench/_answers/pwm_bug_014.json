@@ -1,0 +1,16 @@
+{
+  "case_id": "pwm_bug_014",
+  "category": "synth",
+  "description": "cnt driven from a second always block",
+  "design": "pwm",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 32,
+  "mutated_snippet": "\n    always @(posedge clk) begin\n        if (rst) cnt <= {WIDTH{1'b0}};\n    end",
+  "operator": "second_driver",
+  "original_snippet": "",
+  "tier": "normal"
+}

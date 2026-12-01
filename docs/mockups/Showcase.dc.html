@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FlowMedic showcase</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0066CC;text-decoration:none}a:hover{color:#004C99}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.eye-blink{transform-box:fill-box;transform-origin:center;animation:blink 6s infinite}
+@media (prefers-reduced-motion: reduce){.eye-blink{animation:none}}
+</style>
+</helmet>
+<div style="background: #FFFFFF; color: #1D1D1F; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif">
+
+<nav aria-label="Showcase" style="height: 52px; display: flex; align-items: center; gap: 24px; padding: 0 max(24px, calc((100% - 1040px) / 2)); border-bottom: 1px solid rgba(0,0,0,0.08); font-size: 13px; flex-wrap: wrap">
+<span style="font-weight: 600">FlowMedic</span>
+<div style="flex: 1 1 auto"></div>
+<a href="#how" style="color: #1D1D1F">How it works</a>
+<a href="#results" style="color: #1D1D1F">Results</a>
+<a href="#code" style="color: #1D1D1F">Code</a>
+</nav>
+
+<section style="padding: 112px 24px 96px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<svg width="112" height="112" viewBox="0 0 64 64" role="img" aria-label="Pip, the FlowMedic chip">
+<rect x="20.5" y="8" width="3" height="6" rx="1" fill="#A1A1A6"></rect><rect x="27.5" y="8" width="3" height="6" rx="1" fill="#A1A1A6"></rect><rect x="34.5" y="8" width="3" height="6" rx="1" fill="#A1A1A6"></rect><rect x="41.5" y="8" width="3" height="6" rx="1" fill="#A1A1A6"></rect>
+<rect x="20.5" y="50" width="3" height="6" rx="1" fill="#A1A1A6"></rect><rect x="27.5" y="50" width="3" height="6" rx="1" fill="#A1A1A6"></rect><rect x="34.5" y="50" width="3" height="6" rx="1" fill="#A1A1A6"></rect><rect x="41.5" y="50" width="3" height="6" rx="1" fill="#A1A1A6"></rect>
+<rect x="8" y="20.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect><rect x="8" y="27.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect><rect x="8" y="34.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect><rect x="8" y="41.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect>
+<rect x="50" y="20.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect><rect x="50" y="27.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect><rect x="50" y="34.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect><rect x="50" y="41.5" width="6" height="3" rx="1" fill="#A1A1A6"></rect>
+<rect x="14" y="14" width="36" height="36" rx="7" fill="#1D1D1F"></rect>
+<rect x="19" y="19" width="26" height="26" rx="4" fill="#2C2C2E"></rect>
+<circle cx="20" cy="20" r="1.2" fill="#A1A1A6"></circle>
+<circle cx="27" cy="30" r="2.5" fill="#F5F5F7" class="eye-blink"></circle>
+<circle cx="37" cy="30" r="2.5" fill="#F5F5F7" class="eye-blink"></circle>
+<path d="M27 37 Q32 40 37 37" fill="none" stroke="#F5F5F7" stroke-width="2" stroke-linecap="round"></path>
+</svg>
+<p style="margin: 0; font-size: 19px; font-weight: 600; color: #6E6E73">FlowMedic</p>
+<h1 style="margin: 0; font-size: clamp(48px, 7vw, 88px); line-height: 1.05; letter-spacing: -0.015em; font-weight: 600; max-width: 900px">Failed chip runs, diagnosed.</h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.45; color: #6E6E73; max-width: 640px">An agent that investigates lint, simulation and synthesis failures like an engineer would, shows its evidence, and waits for your approval.</p>
+<div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap; justify-content: center; margin-top: 8px">
+<a href="#replay" style="height: 44px; padding: 0 22px; border-radius: 22px; background: #0066CC; color: #FFFFFF; display: flex; align-items: center; font-size: 17px; font-weight: 500">Watch a replay</a>
+<a href="#results" style="font-size: 17px">See the benchmark ›</a>
+</div>
+</section>
+
+<section id="results" aria-label="Highlights" style="padding: 0 24px 112px; display: flex; justify-content: center">
+<div style="width: 100%; max-width: 1040px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
+<div style="background: #F5F5F7; border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 48px; line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums">100%</span>
+<span style="font-size: 15px; line-height: 21px">of bugs fixed on a 3,200-line RISC-V design.<sup>1</sup></span>
+</div>
+<div style="background: #F5F5F7; border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 48px; line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums">27%</span>
+<span style="font-size: 15px; line-height: 21px">for a single prompt under the same 24k-token budget.<sup>1</sup></span>
+</div>
+<div style="background: #F5F5F7; border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 22px; line-height: 28px; font-weight: 600">Follows the signal.</span>
+<span style="font-size: 15px; line-height: 21px; color: #6E6E73">Traces drivers through the design graph and probes waveforms until the cause is in view.</span>
+</div>
+<div style="background: #F5F5F7; border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 22px; line-height: 28px; font-weight: 600">Knows when to ask.</span>
+<span style="font-size: 15px; line-height: 21px; color: #6E6E73">Escalates testbench bugs and flaky tests instead of patching around them.</span>
+</div>
+</div>
+</section>
+
+<footer style="padding: 24px max(24px, calc((100% - 1040px) / 2)) 48px; border-top: 1px solid rgba(0,0,0,0.08)">
+<p style="margin: 0; font-size: 12px; line-height: 18px; color: #6E6E73">1. Scale tier, test split, n = [n] cases, gpt-6.2-sol, fixes confirmed by visible and hidden tests. With the whole design in one prompt, one-shot fixed 91%. Full method in the benchmark report.</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

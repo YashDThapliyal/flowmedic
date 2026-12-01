@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_515",
+  "category": "logic",
+  "description": "condition `rst` inverted",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "e2e_mutation",
+  "line": 72,
+  "mutated_snippet": "        if (!rst) begin",
+  "operator": "invert_condition",
+  "original_snippet": "        if (rst) begin",
+  "tier": "e2e"
+}

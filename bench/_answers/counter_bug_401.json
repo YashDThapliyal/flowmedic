@@ -1,0 +1,18 @@
+{
+  "action": "escalate",
+  "case_id": "counter_bug_401",
+  "category": "escalate",
+  "description": "wrap_up expects count 10 at the top, but MAX is 9",
+  "design": "counter",
+  "escalation": "testbench_bug",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "tb/counter_tb.v",
+  "kind": "testbench_bug",
+  "line": 124,
+  "mutated_snippet": "",
+  "operator": "escalate_testbench_bug",
+  "original_snippet": "",
+  "tier": "escalation"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_514",
+  "category": "synth",
+  "description": "pcpi_rs1 uses itself instead of reg_op1 (combinational loop)",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 191,
+  "mutated_snippet": "\tassign pcpi_rs1 = pcpi_rs1;",
+  "operator": "comb_loop",
+  "original_snippet": "\tassign pcpi_rs1 = reg_op1;",
+  "tier": "scale"
+}

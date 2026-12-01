@@ -1,0 +1,22 @@
+{
+  "case_id": "alu_bug_102",
+  "category": "logic",
+  "description": "SLT compares as signed, which is wrong only when the operands' top bits differ",
+  "design": "alu",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "subtle_logic",
+  "line": 37,
+  "locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 37
+    }
+  ],
+  "mutated_snippet": "OP_SLT: result = {{(WIDTH-1){1'b0}}, ($signed(a) < $signed(b))};",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "OP_SLT: result = {{(WIDTH-1){1'b0}}, (a < b)};",
+  "tier": "hard"
+}

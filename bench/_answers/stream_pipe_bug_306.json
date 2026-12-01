@@ -1,0 +1,166 @@
+{
+  "case_id": "stream_pipe_bug_306",
+  "category": "flow",
+  "description": "params.yaml no longer defines SP_LAST_OP",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "flow/params.yaml",
+  "kind": "flow",
+  "line": 7,
+  "locations": [
+    {
+      "file": "flow/params.yaml",
+      "line": 7
+    }
+  ],
+  "mutated_snippet": "defines: {}\n",
+  "noise_locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 29
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 7
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 68
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 18
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 46
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 62
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 17
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 29
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 40
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 17
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 19
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 61
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 22
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 30
+    }
+  ],
+  "noisy_of": "stream_pipe_bug_203",
+  "operator": "hard_flow",
+  "original_snippet": "defines:\n  SP_LAST_OP: 5\n",
+  "tier": "noisy"
+}

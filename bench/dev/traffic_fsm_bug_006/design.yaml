@@ -1,0 +1,6 @@
+name: traffic_fsm
+top: traffic_fsm
+tb_top: traffic_fsm_tb
+rtl: [rtl/traffic_fsm.v]
+tb: [tb/traffic_fsm_tb.v]
+tests: [reset_state, ns_holds_without_car, ns_green_to_yellow, ns_yellow_to_ew_green, ew_green_to_yellow, ew_yellow_to_ns_green, late_car, never_both_green]

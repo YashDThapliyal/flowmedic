@@ -1,0 +1,18 @@
+{
+  "case_id": "fifo_bug_011",
+  "category": "synth",
+  "description": "empty uses itself instead of count (combinational loop)",
+  "design": "fifo",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 26,
+  "mutated_snippet": "    assign empty = (empty == {(AW+1){1'b0}});",
+  "operator": "comb_loop",
+  "original_snippet": "    assign empty = (count == {(AW+1){1'b0}});",
+  "tier": "normal"
+}

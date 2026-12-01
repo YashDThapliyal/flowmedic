@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_015",
+  "category": "synth",
+  "description": "next_pc uses itself instead of latched_store (combinational loop)",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1213,
+  "mutated_snippet": "\tassign next_pc = next_pc && latched_branch ? reg_out & ~1 : reg_next_pc;",
+  "operator": "comb_loop",
+  "original_snippet": "\tassign next_pc = latched_store && latched_branch ? reg_out & ~1 : reg_next_pc;",
+  "tier": "scale"
+}

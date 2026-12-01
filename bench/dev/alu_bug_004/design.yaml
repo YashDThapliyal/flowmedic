@@ -1,0 +1,6 @@
+name: alu
+top: alu
+tb_top: alu_tb
+rtl: [rtl/alu.v]
+tb: [tb/alu_tb.v]
+tests: [add, sub, logic_ops, shifts, compare, zero_flag, invalid_op]

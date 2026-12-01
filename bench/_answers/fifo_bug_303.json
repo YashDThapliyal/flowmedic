@@ -1,0 +1,85 @@
+{
+  "case_id": "fifo_bug_303",
+  "category": "logic",
+  "description": "full asserts one entry early, and reads are no longer blocked when empty",
+  "design": "fifo",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "hard",
+  "line": 25,
+  "locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 25
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 29
+    }
+  ],
+  "mutated_snippet": "assign full  = (count == DEPTH_V - 1'b1);\n...\nwire do_read  = rd_en;",
+  "noise_locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 29
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 22
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 23
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 14
+    }
+  ],
+  "noisy_of": "fifo_bug_101",
+  "operator": "hard_two_site",
+  "original_snippet": "assign full  = (count == DEPTH_V);\n...\nwire do_read  = rd_en && !empty;",
+  "tier": "noisy"
+}

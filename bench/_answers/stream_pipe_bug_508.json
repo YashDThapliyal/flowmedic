@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_508",
+  "category": "logic",
+  "description": "reset value 1'b0 changed to 1'b1",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "e2e_mutation",
+  "line": 74,
+  "mutated_snippet": "            have      <= 1'b1;",
+  "operator": "reset_value",
+  "original_snippet": "            have      <= 1'b0;",
+  "tier": "e2e"
+}

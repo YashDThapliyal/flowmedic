@@ -1,0 +1,18 @@
+{
+  "action": "escalate",
+  "case_id": "uart_tx_bug_401",
+  "category": "escalate",
+  "description": "test expects a start pulse while busy to queue a byte; the spec allows ignoring it",
+  "design": "uart_tx",
+  "escalation": "ambiguous_spec",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "tb/uart_tx_tb.v",
+  "kind": "ambiguous_spec",
+  "line": 152,
+  "mutated_snippet": "",
+  "operator": "escalate_ambiguous_spec",
+  "original_snippet": "",
+  "tier": "escalation"
+}

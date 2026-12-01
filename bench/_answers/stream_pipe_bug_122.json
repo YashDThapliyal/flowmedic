@@ -1,0 +1,26 @@
+{
+  "case_id": "stream_pipe_bug_122",
+  "category": "logic",
+  "description": "the first two operations of the sequence are swapped (SUB first, then ADD)",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "two_site",
+  "line": 50,
+  "locations": [
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 50
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 51
+    }
+  ],
+  "mutated_snippet": "4'd0: op = OP_SUB;\n...\n4'd1: op = OP_ADD;",
+  "operator": "hard_two_site",
+  "original_snippet": "4'd0: op = OP_ADD;\n...\n4'd1: op = OP_SUB;",
+  "tier": "hard"
+}

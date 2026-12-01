@@ -1,0 +1,18 @@
+{
+  "case_id": "pwm_bug_011",
+  "category": "synth",
+  "description": "period_start uses itself instead of en (combinational loop)",
+  "design": "pwm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 34,
+  "mutated_snippet": "    assign period_start = period_start && (cnt == {WIDTH{1'b0}});",
+  "operator": "comb_loop",
+  "original_snippet": "    assign period_start = en && (cnt == {WIDTH{1'b0}});",
+  "tier": "normal"
+}

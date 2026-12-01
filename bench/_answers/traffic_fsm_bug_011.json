@@ -1,0 +1,17 @@
+{
+  "case_id": "traffic_fsm_bug_011",
+  "category": "lint",
+  "description": "declared width [1:0] shrunk to [0:0]",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 27,
+  "mutated_snippet": "    reg [0:0] state, next_state;",
+  "operator": "width_change",
+  "original_snippet": "    reg [1:0] state, next_state;",
+  "tier": "normal"
+}

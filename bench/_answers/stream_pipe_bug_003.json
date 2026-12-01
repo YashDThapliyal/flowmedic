@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_003",
+  "category": "logic",
+  "description": "case branches OP_AND and OP_OR swapped",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "e2e_mutation",
+  "line": 32,
+  "mutated_snippet": "            OP_AND: result = a | b;\n            OP_OR:  result = a & b;",
+  "operator": "swap_case_branches",
+  "original_snippet": "            OP_AND: result = a & b;\n            OP_OR:  result = a | b;",
+  "tier": "e2e"
+}

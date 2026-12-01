@@ -1,0 +1,18 @@
+{
+  "case_id": "alu_bug_006",
+  "category": "synth",
+  "description": "zero uses itself instead of result (combinational loop)",
+  "design": "alu",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 43,
+  "mutated_snippet": "    assign zero = (zero == {WIDTH{1'b0}});",
+  "operator": "comb_loop",
+  "original_snippet": "    assign zero = (result == {WIDTH{1'b0}});",
+  "tier": "normal"
+}

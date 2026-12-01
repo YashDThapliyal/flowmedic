@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_504",
+  "category": "logic",
+  "description": "reset value 7'd0 changed to 7'd1",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "e2e_mutation",
+  "line": 78,
+  "mutated_snippet": "            seq       <= 7'd1;",
+  "operator": "reset_value",
+  "original_snippet": "            seq       <= 7'd0;",
+  "tier": "e2e"
+}

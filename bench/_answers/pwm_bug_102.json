@@ -1,0 +1,22 @@
+{
+  "case_id": "pwm_bug_102",
+  "category": "synth",
+  "description": "period_start has a second, equivalent driver",
+  "design": "pwm",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "synth_only",
+  "line": 34,
+  "locations": [
+    {
+      "file": "rtl/pwm.v",
+      "line": 34
+    }
+  ],
+  "mutated_snippet": "assign period_start = en && (cnt == {WIDTH{1'b0}});\n    assign period_start = en & ~|cnt;",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign period_start = en && (cnt == {WIDTH{1'b0}});",
+  "tier": "hard"
+}

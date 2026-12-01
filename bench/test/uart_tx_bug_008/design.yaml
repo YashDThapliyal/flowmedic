@@ -1,0 +1,6 @@
+name: uart_tx
+top: uart_tx
+tb_top: uart_tx_tb
+rtl: [rtl/uart_tx.v]
+tb: [tb/uart_tx_tb.v]
+tests: [reset_idle, send_a5, send_zero, send_ones, busy_flag, done_pulse, back_to_back, start_ignored_while_busy]

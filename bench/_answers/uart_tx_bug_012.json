@@ -1,0 +1,18 @@
+{
+  "case_id": "uart_tx_bug_012",
+  "category": "synth",
+  "description": "busy uses itself instead of state (combinational loop)",
+  "design": "uart_tx",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 29,
+  "mutated_snippet": "    assign busy = (busy != IDLE);",
+  "operator": "comb_loop",
+  "original_snippet": "    assign busy = (state != IDLE);",
+  "tier": "normal"
+}

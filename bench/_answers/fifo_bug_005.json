@@ -1,0 +1,16 @@
+{
+  "case_id": "fifo_bug_005",
+  "category": "logic",
+  "description": "condition `do_read` inverted",
+  "design": "fifo",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 43,
+  "mutated_snippet": "            if (!do_read) begin",
+  "operator": "invert_condition",
+  "original_snippet": "            if (do_read) begin",
+  "tier": "normal"
+}

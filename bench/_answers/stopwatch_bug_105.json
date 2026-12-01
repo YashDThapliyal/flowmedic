@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_105",
+  "category": "logic",
+  "description": "bcd_digit reloads 1 instead of 0 when it wraps",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/bcd_digit.v",
+  "kind": "cross_module",
+  "line": 20,
+  "locations": [
+    {
+      "file": "rtl/bcd_digit.v",
+      "line": 20
+    }
+  ],
+  "mutated_snippet": "digit <= (digit == TOP) ? 4'd1 : digit + 4'd1;",
+  "operator": "hard_cross_module",
+  "original_snippet": "digit <= (digit == TOP) ? 4'd0 : digit + 4'd1;",
+  "tier": "hard"
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "uart_tx_bug_014",
+  "category": "lint",
+  "description": "signal done misspelled as dnoe",
+  "design": "uart_tx",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 69,
+  "mutated_snippet": "                    dnoe  <= 1'b1;",
+  "operator": "misspell_signal",
+  "original_snippet": "                    done  <= 1'b1;",
+  "tier": "normal"
+}

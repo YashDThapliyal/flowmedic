@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_515",
+  "category": "logic",
+  "description": "condition `!mem_do_prefetch || mem_done` inverted",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1882,
+  "mutated_snippet": "\t\t\t\tif (!(!mem_do_prefetch || mem_done)) begin",
+  "operator": "invert_condition",
+  "original_snippet": "\t\t\t\tif (!mem_do_prefetch || mem_done) begin",
+  "tier": "scale"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_006",
+  "category": "logic",
+  "description": "comparison `<=` changed to `<`",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 2498,
+  "mutated_snippet": "\t\t\tif (divisor < dividend) begin",
+  "operator": "compare_op",
+  "original_snippet": "\t\t\tif (divisor <= dividend) begin",
+  "tier": "scale"
+}

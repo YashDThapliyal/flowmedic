@@ -1,0 +1,22 @@
+{
+  "case_id": "uart_tx_bug_123",
+  "category": "synth",
+  "description": "bit_end is declared with an assignment and assigned again",
+  "design": "uart_tx",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "synth_only",
+  "line": 30,
+  "locations": [
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 30
+    }
+  ],
+  "mutated_snippet": "wire bit_end = (clk_cnt == LAST);\n    assign bit_end = (clk_cnt == LAST);",
+  "operator": "hard_synth_only",
+  "original_snippet": "wire bit_end = (clk_cnt == LAST);",
+  "tier": "hard"
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "uart_tx_bug_101",
+  "category": "synth",
+  "description": "busy has a second, equivalent driver (|state)",
+  "design": "uart_tx",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "synth_only",
+  "line": 29,
+  "locations": [
+    {
+      "file": "rtl/uart_tx.v",
+      "line": 29
+    }
+  ],
+  "mutated_snippet": "assign busy = (state != IDLE);\n    assign busy = |state;",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign busy = (state != IDLE);",
+  "tier": "hard"
+}

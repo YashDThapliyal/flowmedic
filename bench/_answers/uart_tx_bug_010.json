@@ -1,0 +1,17 @@
+{
+  "case_id": "uart_tx_bug_010",
+  "category": "lint",
+  "description": "signal shreg misspelled as srheg",
+  "design": "uart_tx",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 55,
+  "mutated_snippet": "                    tx    <= srheg[0];          // old shreg: non-blocking",
+  "operator": "misspell_signal",
+  "original_snippet": "                    tx    <= shreg[0];          // old shreg: non-blocking",
+  "tier": "normal"
+}

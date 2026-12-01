@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_502",
+  "category": "synth",
+  "description": "launch_next_insn has a second driver: a leftover tie-off",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1401,
+  "mutated_snippet": "\tassign launch_next_insn = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "scale"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "traffic_fsm_bug_009",
+  "category": "synth",
+  "description": "default assignment `next_state = state;` removed from combinational block",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 32,
+  "mutated_snippet": "",
+  "operator": "remove_default",
+  "original_snippet": "        next_state = state;",
+  "tier": "normal"
+}

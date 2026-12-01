@@ -1,0 +1,6 @@
+name: fifo
+top: fifo
+tb_top: fifo_tb
+rtl: [rtl/fifo.v]
+tb: [tb/fifo_tb.v]
+tests: [reset_state, write_read, full_flag, empty_flag, wraparound, overflow_ignored, underflow_ignored, simultaneous_rw]

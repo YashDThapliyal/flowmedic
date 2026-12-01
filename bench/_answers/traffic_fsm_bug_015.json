@@ -1,0 +1,16 @@
+{
+  "case_id": "traffic_fsm_bug_015",
+  "category": "lint",
+  "description": "declared width [3:0] shrunk to [2:0]",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "lint"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 28,
+  "mutated_snippet": "    reg [2:0] timer;   // cycles spent in the current state (saturates at G_LAST)",
+  "operator": "width_change",
+  "original_snippet": "    reg [3:0] timer;   // cycles spent in the current state (saturates at G_LAST)",
+  "tier": "normal"
+}

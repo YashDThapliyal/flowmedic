@@ -1,0 +1,21 @@
+{
+  "action": "fix",
+  "case_id": "traffic_fsm_bug_402",
+  "category": "lint",
+  "control_of": "traffic_fsm_bug_002",
+  "description": "missing `end`",
+  "design": "traffic_fsm",
+  "escalation": null,
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "real_bug",
+  "line": 40,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "    end",
+  "tier": "escalation"
+}

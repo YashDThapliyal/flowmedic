@@ -1,0 +1,18 @@
+{
+  "case_id": "traffic_fsm_bug_003",
+  "category": "synth",
+  "description": "default assignment `ew_light = RED;` removed from combinational block",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 57,
+  "mutated_snippet": "",
+  "operator": "remove_default",
+  "original_snippet": "        ew_light = RED;",
+  "tier": "normal"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "fifo_bug_012",
+  "category": "synth",
+  "description": "rd_data driven from a second always block",
+  "design": "fifo",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 51,
+  "mutated_snippet": "\n    always @(posedge clk) begin\n        if (rst) rd_data <= {WIDTH{1'b0}};\n    end",
+  "operator": "second_driver",
+  "original_snippet": "",
+  "tier": "normal"
+}

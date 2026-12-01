@@ -1,0 +1,17 @@
+{
+  "case_id": "fifo_bug_008",
+  "category": "lint",
+  "description": "declared width [AW-1:0] shrunk to [AW-2:0]",
+  "design": "fifo",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 23,
+  "mutated_snippet": "    reg [AW-2:0]    rd_ptr;",
+  "operator": "width_change",
+  "original_snippet": "    reg [AW-1:0]    rd_ptr;",
+  "tier": "normal"
+}

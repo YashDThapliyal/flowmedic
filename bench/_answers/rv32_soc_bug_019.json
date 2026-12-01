@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_019",
+  "category": "synth",
+  "description": "mem_rdata_latched_noshuffle uses itself instead of mem_xfer (combinational loop)",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 384,
+  "mutated_snippet": "\tassign mem_rdata_latched_noshuffle = (mem_rdata_latched_noshuffle || LATCHED_MEM_RDATA) ? mem_rdata : mem_rdata_q;",
+  "operator": "comb_loop",
+  "original_snippet": "\tassign mem_rdata_latched_noshuffle = (mem_xfer || LATCHED_MEM_RDATA) ? mem_rdata : mem_rdata_q;",
+  "tier": "scale"
+}

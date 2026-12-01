@@ -1,0 +1,16 @@
+{
+  "case_id": "traffic_fsm_bug_006",
+  "category": "logic",
+  "description": "condition `timer == Y_LAST` inverted",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 35,
+  "mutated_snippet": "            NS_YELLOW: if (!(timer == Y_LAST))           next_state = EW_GREEN;",
+  "operator": "invert_condition",
+  "original_snippet": "            NS_YELLOW: if (timer == Y_LAST)           next_state = EW_GREEN;",
+  "tier": "normal"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "counter_bug_007",
+  "category": "lint",
+  "description": "signal at_bottom misspelled as at_obttom",
+  "design": "counter",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "normal",
+  "line": 20,
+  "mutated_snippet": "    assign wrap = en && (up ? at_top : at_obttom);",
+  "operator": "misspell_signal",
+  "original_snippet": "    assign wrap = en && (up ? at_top : at_bottom);",
+  "tier": "normal"
+}

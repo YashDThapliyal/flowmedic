@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_501",
+  "category": "logic",
+  "description": "case branches latched_is_lh and latched_is_lb swapped",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1904,
+  "mutated_snippet": "\t\t\t\t\t\t\tlatched_is_lh: reg_out <= $signed(mem_rdata_word[7:0]);\n\t\t\t\t\t\t\tlatched_is_lb: reg_out <= $signed(mem_rdata_word[15:0]);",
+  "operator": "swap_case_branches",
+  "original_snippet": "\t\t\t\t\t\t\tlatched_is_lh: reg_out <= $signed(mem_rdata_word[15:0]);\n\t\t\t\t\t\t\tlatched_is_lb: reg_out <= $signed(mem_rdata_word[7:0]);",
+  "tier": "scale"
+}

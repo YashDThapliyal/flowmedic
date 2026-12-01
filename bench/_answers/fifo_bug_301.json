@@ -1,0 +1,76 @@
+{
+  "case_id": "fifo_bug_301",
+  "category": "lint",
+  "description": "declared width [AW-1:0] shrunk to [AW-2:0]",
+  "design": "fifo",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 23,
+  "mutated_snippet": "    reg [AW-2:0]    rd_ptr;",
+  "noise_locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 23
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 29
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 22
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 14
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 12
+    }
+  ],
+  "noisy_of": "fifo_bug_008",
+  "operator": "width_change",
+  "original_snippet": "    reg [AW-1:0]    rd_ptr;",
+  "tier": "noisy"
+}

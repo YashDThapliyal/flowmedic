@@ -1,0 +1,22 @@
+{
+  "case_id": "stream_pipe_bug_205",
+  "category": "flow",
+  "description": "synth.ys reads sp_defs.v last, so SP_KEY_INIT is undefined in synthesis",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "flow/synth.ys",
+  "kind": "flow",
+  "line": 2,
+  "locations": [
+    {
+      "file": "flow/synth.ys",
+      "line": 2
+    }
+  ],
+  "mutated_snippet": "rtl/fifo.v rtl/counter.v rtl/alu.v rtl/stream_pipe.v rtl/sp_defs.v",
+  "operator": "hard_flow",
+  "original_snippet": "rtl/sp_defs.v rtl/fifo.v rtl/counter.v rtl/alu.v rtl/stream_pipe.v",
+  "tier": "flow"
+}

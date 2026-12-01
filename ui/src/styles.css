@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+/* V3 design tokens (docs: ~/Downloads/flowmedic-v3-design/tokens.css). Every color means one thing:
+   acc = interaction, sig = signals and evidence, ok = confirmed by tools, warn = needs attention,
+   bad = failures and discrepancies, t1/t2/t3 = text hierarchy. Components use only these. */
+:root, [data-theme="light"] {
+  --fm-page: #E4E4E8;
+  --fm-win: #FFFFFF;
+  --fm-chrome: #F7F7F9;
+  --fm-side: #F2F2F5;
+  --fm-panel: #FAFAFB;
+  --fm-sep: rgba(0,0,0,0.08);
+  --fm-sepS: rgba(0,0,0,0.14);
+  --fm-t1: #1D1D1F;
+  --fm-t2: #48484D;
+  --fm-t3: #6E6E73;
+  --fm-fill: rgba(0,0,0,0.045);
+  --fm-fill2: rgba(0,0,0,0.075);
+  --fm-acc: #0071E3;
+  --fm-accStrong: #0071E3;      /* fills behind white text (AA) */
+  --fm-accBg: #E8F1FD;
+  --fm-accFg: #FFFFFF;
+  --fm-sel: #DCE9FB;
+  --fm-sig: #0A7783;
+  --fm-sigBg: #E2F2F3;
+  --fm-ok: #1D7634;
+  --fm-okBg: #E6F4E9;
+  --fm-warn: #965A00;
+  --fm-warnBg: #FFF4E0;
+  --fm-bad: #C4291F;
+  --fm-badBg: #FDEDEC;
+  --fm-code: #FFFFFF;
+  --fm-gutter: #6E6E73;        /* line numbers at AA (design token #9A9AA0 is 2.8:1) */
+  --fm-hl: #FFF7DA;
+  --fm-kw: #AD3DA4;
+  --fm-num: #272AD8;
+  --fm-com: #5D6C79;
+  --fm-typ: #3E8087;
+  --fm-addBg: #E9F6EC;
+  --fm-addFg: #145A2B;
+  --fm-delBg: #FDEDEC;
+  --fm-delFg: #8E1B1B;
+  --fm-btn: #FFFFFF;
+  --fm-btnB: rgba(0,0,0,0.14);
+  --fm-grid: rgba(0,0,0,0.06);
+  --fm-trace: #3A3A3F;
+  --fm-shadow: 0 0 0 0.5px rgba(0,0,0,0.22), 0 24px 64px rgba(0,0,0,0.16);
+  --fm-pop: 0 0 0 0.5px rgba(0,0,0,0.18), 0 10px 30px rgba(0,0,0,0.14);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --fm-page: #0E0E10;
+  --fm-win: #1C1C1E;
+  --fm-chrome: #262628;
+  --fm-side: #232325;
+  --fm-panel: #202022;
+  --fm-sep: rgba(255,255,255,0.08);
+  --fm-sepS: rgba(255,255,255,0.14);
+  --fm-t1: #ECECEF;
+  --fm-t2: #BDBDC4;
+  --fm-t3: #8F8F96;
+  --fm-fill: rgba(255,255,255,0.055);
+  --fm-fill2: rgba(255,255,255,0.09);
+  --fm-acc: #3B9BFF;            /* links and selection text at AA on dark panels (design token #0A84FF) */
+  --fm-accStrong: #0A6CD6;      /* fills behind white text (AA) */
+  --fm-accBg: rgba(10,132,255,0.16);
+  --fm-accFg: #FFFFFF;
+  --fm-sel: rgba(10,132,255,0.24);
+  --fm-sig: #48C6D0;
+  --fm-sigBg: rgba(72,198,208,0.14);
+  --fm-ok: #63CF7F;
+  --fm-okBg: rgba(99,207,127,0.13);
+  --fm-warn: #F2B24C;
+  --fm-warnBg: rgba(242,178,76,0.13);
+  --fm-bad: #FF7B72;
+  --fm-badBg: rgba(255,123,114,0.13);
+  --fm-code: #18181A;
+  --fm-gutter: #8F8F96;        /* line numbers at AA (design token #6C6C73) */
+  --fm-hl: rgba(242,206,90,0.12);
+  --fm-kw: #FF7AB2;
+  --fm-num: #D9C97C;
+  --fm-com: #7F8C98;
+  --fm-typ: #78C2B3;
+  --fm-addBg: rgba(99,207,127,0.12);
+  --fm-addFg: #A6E6B6;
+  --fm-delBg: rgba(255,123,114,0.12);
+  --fm-delFg: #FFB3AC;
+  --fm-btn: #323235;
+  --fm-btnB: rgba(255,255,255,0.12);
+  --fm-grid: rgba(255,255,255,0.06);
+  --fm-trace: #C9C9CF;
+  --fm-shadow: 0 0 0 0.5px rgba(255,255,255,0.14), 0 24px 64px rgba(0,0,0,0.55);
+  --fm-pop: 0 0 0 0.5px rgba(255,255,255,0.16), 0 10px 30px rgba(0,0,0,0.5);
+  color-scheme: dark;
+}
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --color-page: var(--fm-page);
+  --color-win: var(--fm-win);
+  --color-chrome: var(--fm-chrome);
+  --color-side: var(--fm-side);
+  --color-panel: var(--fm-panel);
+  --color-sep: var(--fm-sep);
+  --color-sep-s: var(--fm-sepS);
+  --color-t1: var(--fm-t1);
+  --color-t2: var(--fm-t2);
+  --color-t3: var(--fm-t3);
+  --color-fill: var(--fm-fill);
+  --color-fill2: var(--fm-fill2);
+  --color-acc: var(--fm-acc);
+  --color-acc-bg: var(--fm-accBg);
+  --color-acc-strong: var(--fm-accStrong);
+  --color-acc-fg: var(--fm-accFg);
+  --color-sel: var(--fm-sel);
+  --color-sig: var(--fm-sig);
+  --color-sig-bg: var(--fm-sigBg);
+  --color-ok: var(--fm-ok);
+  --color-ok-bg: var(--fm-okBg);
+  --color-warn: var(--fm-warn);
+  --color-warn-bg: var(--fm-warnBg);
+  --color-bad: var(--fm-bad);
+  --color-bad-bg: var(--fm-badBg);
+  --color-code: var(--fm-code);
+  --color-gutter: var(--fm-gutter);
+  --color-hl: var(--fm-hl);
+  --color-add-bg: var(--fm-addBg);
+  --color-add-fg: var(--fm-addFg);
+  --color-del-bg: var(--fm-delBg);
+  --color-del-fg: var(--fm-delFg);
+  --color-btn: var(--fm-btn);
+  --color-btn-b: var(--fm-btnB);
+  --color-grid: var(--fm-grid);
+  --color-trace: var(--fm-trace);
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    margin: 0; background: var(--fm-win); color: var(--fm-t1);
+    font-family: var(--font-sans); font-size: 13px; line-height: 1.4;
+    -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums;
+  }
+  a { color: var(--fm-acc); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  button { font-family: inherit; cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--fm-acc); outline-offset: 1px; border-radius: 5px; }
+  ::selection { background: var(--fm-sel); }
+}
+
+/* type roles (DESIGN_SPEC "Typography") */
+.t-headline { font-size: 26px; line-height: 1.22; font-weight: 700; letter-spacing: -0.5px; }
+.t-now { font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.2px; }
+.t-section { font-size: 15px; line-height: 1.3; font-weight: 600; }
+.t-body { font-size: 14px; line-height: 1.5; }
+.t-meta { font-size: 12px; line-height: 1.4; color: var(--fm-t3); }
+.t-label { font-size: 11px; line-height: 1.3; font-weight: 600; color: var(--fm-t3); }
+.mono { font-family: var(--font-mono); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* skeleton rows: static, no spinners in the layout */
+.skeleton { background: var(--fm-fill); border-radius: 6px; }
+
+/* panel splitter grab handle */
+.fm-handle { position: relative; width: 1px; background: var(--fm-sep); }
+.fm-handle::after { content: ""; position: absolute; top: 50%; left: -2px; width: 5px; height: 36px; margin-top: -18px;
+  border-radius: 3px; background: var(--fm-sepS); opacity: 0; transition: opacity .15s; }
+.fm-handle:hover::after, .fm-handle[data-resize-handle-state="drag"]::after { opacity: 1; }
+.fm-handle-h { position: relative; height: 1px; background: var(--fm-sep); }
+.fm-handle-h::after { content: ""; position: absolute; left: 50%; top: -2px; height: 5px; width: 36px; margin-left: -18px;
+  border-radius: 3px; background: var(--fm-sepS); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

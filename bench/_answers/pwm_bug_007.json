@@ -1,0 +1,18 @@
+{
+  "case_id": "pwm_bug_007",
+  "category": "lint",
+  "description": "signal last_cycle misspelled as lsat_cycle",
+  "design": "pwm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 29,
+  "mutated_snippet": "            if (lsat_cycle) duty_q <= duty;",
+  "operator": "misspell_signal",
+  "original_snippet": "            if (last_cycle) duty_q <= duty;",
+  "tier": "normal"
+}

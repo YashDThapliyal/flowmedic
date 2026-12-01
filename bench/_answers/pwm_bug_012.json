@@ -1,0 +1,16 @@
+{
+  "case_id": "pwm_bug_012",
+  "category": "logic",
+  "description": "condition `last_cycle` inverted",
+  "design": "pwm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 29,
+  "mutated_snippet": "            if (!last_cycle) duty_q <= duty;",
+  "operator": "invert_condition",
+  "original_snippet": "            if (last_cycle) duty_q <= duty;",
+  "tier": "normal"
+}

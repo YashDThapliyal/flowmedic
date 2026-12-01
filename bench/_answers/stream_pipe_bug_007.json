@@ -1,0 +1,22 @@
+{
+  "case_id": "stream_pipe_bug_007",
+  "category": "logic",
+  "description": "ALU SHR masks the shift amount with b[1:0], so it is wrong only when the running key has bit 2 set",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "e2e",
+  "line": 36,
+  "locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 36
+    }
+  ],
+  "mutated_snippet": "OP_SHR: result = a >> b[1:0];",
+  "operator": "hard_e2e",
+  "original_snippet": "OP_SHR: result = a >> b[SW-1:0];",
+  "tier": "e2e"
+}

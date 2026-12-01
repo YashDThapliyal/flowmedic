@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_513",
+  "category": "logic",
+  "description": "condition `out_valid && out_ready` inverted",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "e2e_mutation",
+  "line": 81,
+  "mutated_snippet": "            if (!(out_valid && out_ready)) out_valid <= 1'b0;",
+  "operator": "invert_condition",
+  "original_snippet": "            if (out_valid && out_ready) out_valid <= 1'b0;",
+  "tier": "e2e"
+}

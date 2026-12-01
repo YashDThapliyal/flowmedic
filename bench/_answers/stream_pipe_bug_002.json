@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_002",
+  "category": "logic",
+  "description": "case branches OP_XOR and OP_SHL swapped",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "e2e_mutation",
+  "line": 34,
+  "mutated_snippet": "            OP_XOR: result = a << b[SW-1:0];\n            OP_SHL: result = a ^ b;",
+  "operator": "swap_case_branches",
+  "original_snippet": "            OP_XOR: result = a ^ b;\n            OP_SHL: result = a << b[SW-1:0];",
+  "tier": "e2e"
+}

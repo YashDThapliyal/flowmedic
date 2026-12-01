@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_502",
+  "category": "logic",
+  "description": "case branches 4'd1 and 4'd2 swapped",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/stream_pipe.v",
+  "kind": "e2e_mutation",
+  "line": 51,
+  "mutated_snippet": "            4'd1: op = OP_XOR;\n            4'd2: op = OP_SUB;",
+  "operator": "swap_case_branches",
+  "original_snippet": "            4'd1: op = OP_SUB;\n            4'd2: op = OP_XOR;",
+  "tier": "e2e"
+}

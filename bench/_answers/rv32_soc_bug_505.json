@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_505",
+  "category": "synth",
+  "description": "mem_ready uses itself instead of ram_ready (combinational loop)",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/rv32_soc.v",
+  "kind": "scale_mutation",
+  "line": 58,
+  "mutated_snippet": "    assign mem_ready = mem_ready || io_ready;",
+  "operator": "comb_loop",
+  "original_snippet": "    assign mem_ready = ram_ready || io_ready;",
+  "tier": "scale"
+}

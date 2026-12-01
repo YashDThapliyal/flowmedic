@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_503",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "e2e_mutation",
+  "line": 26,
+  "mutated_snippet": "    assign empty = (count != {(AW+1){1'b0}});",
+  "operator": "equality_op",
+  "original_snippet": "    assign empty = (count == {(AW+1){1'b0}});",
+  "tier": "e2e"
+}

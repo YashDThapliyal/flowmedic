@@ -1,0 +1,26 @@
+{
+  "case_id": "alu_bug_104",
+  "category": "logic",
+  "description": "shift directions swapped between OP_SHL and OP_SHR",
+  "design": "alu",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "two_site",
+  "line": 35,
+  "locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 35
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 36
+    }
+  ],
+  "mutated_snippet": "OP_SHL: result = a >> b[SW-1:0];\n...\nOP_SHR: result = a << b[SW-1:0];",
+  "operator": "hard_two_site",
+  "original_snippet": "OP_SHL: result = a << b[SW-1:0];\n...\nOP_SHR: result = a >> b[SW-1:0];",
+  "tier": "hard"
+}

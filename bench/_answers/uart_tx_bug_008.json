@@ -1,0 +1,17 @@
+{
+  "case_id": "uart_tx_bug_008",
+  "category": "synth",
+  "description": "busy has a second driver: a leftover tie-off",
+  "design": "uart_tx",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 30,
+  "mutated_snippet": "    assign busy = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "normal"
+}

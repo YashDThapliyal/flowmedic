@@ -1,0 +1,6 @@
+# Build configuration read by the checks (see flowmedic/flow.py)
+top: stopwatch
+clock: clk
+reset: rst
+params: {}
+defines: {}

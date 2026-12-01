@@ -1,0 +1,8 @@
+# Yosys synthesis script for the synth check
+read_verilog -sv rtl/pwm.v
+hierarchy -check -top pwm
+proc
+check -assert
+synth -top pwm
+check -assert
+stat

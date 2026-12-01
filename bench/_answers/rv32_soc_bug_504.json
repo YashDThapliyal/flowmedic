@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_504",
+  "category": "lint",
+  "description": "missing `endcase`",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 415,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "\t\t\t\tendcase",
+  "tier": "scale"
+}

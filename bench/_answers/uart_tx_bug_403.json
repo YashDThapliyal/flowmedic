@@ -1,0 +1,19 @@
+{
+  "action": "fix",
+  "case_id": "uart_tx_bug_403",
+  "category": "logic",
+  "control_of": "uart_tx_bug_001",
+  "description": "`+ 1` changed to `- 1`",
+  "design": "uart_tx",
+  "escalation": null,
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "real_bug",
+  "line": 65,
+  "mutated_snippet": "                        bit_idx <= bit_idx - 1'b1;",
+  "operator": "inc_dec",
+  "original_snippet": "                        bit_idx <= bit_idx + 1'b1;",
+  "tier": "escalation"
+}

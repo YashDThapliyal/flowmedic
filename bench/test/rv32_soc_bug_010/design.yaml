@@ -1,0 +1,9 @@
+name: rv32_soc
+top: rv32_soc
+tb_top: rv32_soc_tb
+rtl: [rtl/picorv32.v, rtl/soc_ram.v, rtl/soc_io.v, rtl/rv32_soc.v]
+tb: [tb/rv32_soc_tb.v]
+tests: [alu_ops, shifts, branches, memory, jumps, muldiv]
+# Third-party IP (PicoRV32) is not -Wall clean by design; these warning classes are waived
+# for this design only, like an IP waiver list in a real flow.
+lint_waivers: [BLKSEQ, GENUNNAMED, DECLFILENAME, UNUSEDSIGNAL, UNUSEDPARAM]

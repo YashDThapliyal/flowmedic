@@ -1,0 +1,19 @@
+{
+  "action": "fix",
+  "case_id": "counter_bug_404",
+  "category": "logic",
+  "control_of": "counter_bug_003",
+  "description": "condition `en` inverted",
+  "design": "counter",
+  "escalation": null,
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "real_bug",
+  "line": 25,
+  "mutated_snippet": "        end else if (!en) begin",
+  "operator": "invert_condition",
+  "original_snippet": "        end else if (en) begin",
+  "tier": "escalation"
+}

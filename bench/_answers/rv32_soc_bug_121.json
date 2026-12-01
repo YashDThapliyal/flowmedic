@@ -1,0 +1,22 @@
+{
+  "case_id": "rv32_soc_bug_121",
+  "category": "logic",
+  "description": "RAM byte lane 2 stores the top byte of wdata (wdata[31:24] instead of wdata[23:16])",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/soc_ram.v",
+  "kind": "cross_module",
+  "line": 24,
+  "locations": [
+    {
+      "file": "rtl/soc_ram.v",
+      "line": 24
+    }
+  ],
+  "mutated_snippet": "if (wstrb[2]) mem[addr][23:16] <= wdata[31:24];",
+  "operator": "hard_cross_module",
+  "original_snippet": "if (wstrb[2]) mem[addr][23:16] <= wdata[23:16];",
+  "tier": "hard"
+}

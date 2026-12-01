@@ -1,0 +1,22 @@
+{
+  "case_id": "rv32_soc_bug_204",
+  "category": "flow",
+  "description": "params.yaml names the reset rst, but the SoC's reset port is resetn",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint"
+  ],
+  "file": "flow/params.yaml",
+  "kind": "flow",
+  "line": 4,
+  "locations": [
+    {
+      "file": "flow/params.yaml",
+      "line": 4
+    }
+  ],
+  "mutated_snippet": "reset: rst",
+  "operator": "hard_flow",
+  "original_snippet": "reset: resetn",
+  "tier": "flow"
+}

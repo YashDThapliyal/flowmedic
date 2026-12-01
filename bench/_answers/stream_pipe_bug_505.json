@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_505",
+  "category": "logic",
+  "description": "condition `do_write` inverted",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "e2e_mutation",
+  "line": 39,
+  "mutated_snippet": "            if (!do_write) begin",
+  "operator": "invert_condition",
+  "original_snippet": "            if (do_write) begin",
+  "tier": "e2e"
+}

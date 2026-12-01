@@ -1,0 +1,17 @@
+{
+  "case_id": "alu_bug_005",
+  "category": "lint",
+  "description": "declared width [WIDTH-1:0] shrunk to [WIDTH-2:0]",
+  "design": "alu",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 8,
+  "mutated_snippet": "    input  wire [WIDTH-2:0] b,",
+  "operator": "width_change",
+  "original_snippet": "    input  wire [WIDTH-1:0] b,",
+  "tier": "normal"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "pwm_bug_008",
+  "category": "logic",
+  "description": "comparison `<` changed to `<=`",
+  "design": "pwm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 33,
+  "mutated_snippet": "    assign pwm_out      = en && (cnt <= duty_q);",
+  "operator": "compare_op",
+  "original_snippet": "    assign pwm_out      = en && (cnt < duty_q);",
+  "tier": "normal"
+}

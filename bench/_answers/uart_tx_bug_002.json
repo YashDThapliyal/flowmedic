@@ -1,0 +1,16 @@
+{
+  "case_id": "uart_tx_bug_002",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "uart_tx",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 59,
+  "mutated_snippet": "                    if (bit_idx != 3'd7) begin",
+  "operator": "equality_op",
+  "original_snippet": "                    if (bit_idx == 3'd7) begin",
+  "tier": "normal"
+}

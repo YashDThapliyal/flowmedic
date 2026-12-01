@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_508",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1069,
+  "mutated_snippet": "\t\t\tinstr_sub   <= is_alu_reg_reg && mem_rdata_q[14:12] == 3'b000 && mem_rdata_q[31:25] != 7'b0100000;",
+  "operator": "equality_op",
+  "original_snippet": "\t\t\tinstr_sub   <= is_alu_reg_reg && mem_rdata_q[14:12] == 3'b000 && mem_rdata_q[31:25] == 7'b0100000;",
+  "tier": "scale"
+}

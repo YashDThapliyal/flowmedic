@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_503",
+  "category": "synth",
+  "description": "mem_xfer uses itself instead of mem_valid (combinational loop)",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 373,
+  "mutated_snippet": "\tassign mem_xfer = (mem_xfer && mem_ready) || (mem_la_use_prefetched_high_word && mem_do_rinst);",
+  "operator": "comb_loop",
+  "original_snippet": "\tassign mem_xfer = (mem_valid && mem_ready) || (mem_la_use_prefetched_high_word && mem_do_rinst);",
+  "tier": "scale"
+}

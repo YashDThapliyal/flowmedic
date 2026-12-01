@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_104",
+  "category": "logic",
+  "description": "prescaler LAST computed as DIV instead of DIV - 1, which truncates to 0 and ticks every cycle",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/prescaler.v",
+  "kind": "cross_module",
+  "line": 12,
+  "locations": [
+    {
+      "file": "rtl/prescaler.v",
+      "line": 12
+    }
+  ],
+  "mutated_snippet": "localparam integer LAST_I = DIV;",
+  "operator": "hard_cross_module",
+  "original_snippet": "localparam integer LAST_I = DIV - 1;",
+  "tier": "hard"
+}

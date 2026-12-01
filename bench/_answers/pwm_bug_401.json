@@ -1,0 +1,18 @@
+{
+  "action": "escalate",
+  "case_id": "pwm_bug_401",
+  "category": "escalate",
+  "description": "random idle cycles before the first test overrun a tight watchdog",
+  "design": "pwm",
+  "escalation": "flaky_test",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "tb/pwm_tb.v",
+  "kind": "flaky_test",
+  "line": 173,
+  "mutated_snippet": "",
+  "operator": "escalate_flaky_test",
+  "original_snippet": "",
+  "tier": "escalation"
+}

@@ -1,0 +1,8 @@
+# Yosys synthesis script for the synth check
+read_verilog -sv rtl/counter.v
+hierarchy -check -top counter
+proc
+check -assert
+synth -top counter
+check -assert
+stat

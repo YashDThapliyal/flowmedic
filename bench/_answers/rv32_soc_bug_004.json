@@ -1,0 +1,18 @@
+{
+  "case_id": "rv32_soc_bug_004",
+  "category": "lint",
+  "description": "missing `end`",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1421,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "\t\tend",
+  "tier": "scale"
+}

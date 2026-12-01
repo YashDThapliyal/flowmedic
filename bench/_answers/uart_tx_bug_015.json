@@ -1,0 +1,17 @@
+{
+  "case_id": "uart_tx_bug_015",
+  "category": "lint",
+  "description": "declared width [2:0] shrunk to [1:0]",
+  "design": "uart_tx",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 26,
+  "mutated_snippet": "    reg [1:0]    bit_idx;   // which data bit is on the line",
+  "operator": "width_change",
+  "original_snippet": "    reg [2:0]    bit_idx;   // which data bit is on the line",
+  "tier": "normal"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "fifo_bug_015",
+  "category": "lint",
+  "description": "missing `end`",
+  "design": "fifo",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 42,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "            end",
+  "tier": "normal"
+}

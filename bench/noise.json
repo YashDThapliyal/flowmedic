@@ -1,0 +1,22 @@
+{
+  "alu_bug_301": 71482,
+  "fifo_bug_301": 289149,
+  "fifo_bug_302": 482058,
+  "fifo_bug_303": 421706,
+  "fifo_bug_304": 176119,
+  "pwm_bug_301": 821553,
+  "rv32_soc_bug_301": 284725,
+  "rv32_soc_bug_302": 207486,
+  "rv32_soc_bug_303": 597992,
+  "rv32_soc_bug_304": 387732,
+  "rv32_soc_bug_305": 957469,
+  "rv32_soc_bug_306": 385579,
+  "stream_pipe_bug_301": 448617,
+  "stream_pipe_bug_302": 293899,
+  "stream_pipe_bug_303": 762604,
+  "stream_pipe_bug_304": 126697,
+  "stream_pipe_bug_305": 386717,
+  "stream_pipe_bug_306": 755931,
+  "traffic_fsm_bug_301": 573963,
+  "uart_tx_bug_301": 464868
+}

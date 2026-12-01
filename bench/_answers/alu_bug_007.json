@@ -1,0 +1,17 @@
+{
+  "case_id": "alu_bug_007",
+  "category": "lint",
+  "description": "signal result misspelled as rseult",
+  "design": "alu",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 27,
+  "mutated_snippet": "        rseult = {WIDTH{1'b0}};",
+  "operator": "misspell_signal",
+  "original_snippet": "        result = {WIDTH{1'b0}};",
+  "tier": "normal"
+}

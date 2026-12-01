@@ -1,0 +1,16 @@
+{
+  "case_id": "alu_bug_010",
+  "category": "logic",
+  "description": "comparison `<` changed to `<=`",
+  "design": "alu",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 37,
+  "mutated_snippet": "            OP_SLT: result = {{(WIDTH-1){1'b0}}, (a <= b)};",
+  "operator": "compare_op",
+  "original_snippet": "            OP_SLT: result = {{(WIDTH-1){1'b0}}, (a < b)};",
+  "tier": "normal"
+}

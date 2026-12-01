@@ -1,0 +1,23 @@
+{
+  "case_id": "rv32_soc_bug_203",
+  "category": "flow",
+  "description": "filelist.f is missing rtl/soc_io.v",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "flow/filelist.f",
+  "kind": "flow",
+  "line": 1,
+  "locations": [
+    {
+      "file": "flow/filelist.f",
+      "line": 1
+    }
+  ],
+  "mutated_snippet": "",
+  "operator": "hard_flow",
+  "original_snippet": "rtl/soc_io.v\n",
+  "tier": "flow"
+}

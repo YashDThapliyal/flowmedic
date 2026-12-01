@@ -1,0 +1,17 @@
+{
+  "case_id": "alu_bug_001",
+  "category": "lint",
+  "description": "declared width [WIDTH-1:0] shrunk to [WIDTH-2:0]",
+  "design": "alu",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 10,
+  "mutated_snippet": "    output reg  [WIDTH-2:0] result,",
+  "operator": "width_change",
+  "original_snippet": "    output reg  [WIDTH-1:0] result,",
+  "tier": "normal"
+}

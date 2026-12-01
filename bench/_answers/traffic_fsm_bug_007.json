@@ -1,0 +1,16 @@
+{
+  "case_id": "traffic_fsm_bug_007",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 34,
+  "mutated_snippet": "            NS_GREEN:  if (timer != G_LAST && ew_car) next_state = NS_YELLOW;",
+  "operator": "equality_op",
+  "original_snippet": "            NS_GREEN:  if (timer == G_LAST && ew_car) next_state = NS_YELLOW;",
+  "tier": "normal"
+}

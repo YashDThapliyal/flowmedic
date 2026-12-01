@@ -1,0 +1,231 @@
+{
+  "case_id": "rv32_soc_bug_302",
+  "category": "logic",
+  "description": "case branches latched_is_lu and latched_is_lh swapped",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale",
+  "line": 1903,
+  "mutated_snippet": "\t\t\t\t\t\t\tlatched_is_lu: reg_out <= $signed(mem_rdata_word[15:0]);\n\t\t\t\t\t\t\tlatched_is_lh: reg_out <= mem_rdata_word;",
+  "noise_locations": [
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1306
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1216
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 664
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 44
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 651
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2328
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2341
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 107
+    },
+    {
+      "file": "rtl/soc_ram.v",
+      "line": 7
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2459
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 652
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 232
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2242
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/soc_io.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 143
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2461
+    },
+    {
+      "file": "rtl/rv32_soc.v",
+      "line": 18
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2201
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2764
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2596
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 673
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1204
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 146
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2594
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 151
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 125
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 376
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 98
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2549
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 140
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2890
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1370
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2208
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2869
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2894
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 116
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1206
+    },
+    {
+      "file": "rtl/soc_ram.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2458
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2742
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2995
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2598
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2323
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 234
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 660
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 1203
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 90
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 2846
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 677
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 764
+    },
+    {
+      "file": "rtl/picorv32.v",
+      "line": 676
+    },
+    {
+      "file": "rtl/soc_io.v",
+      "line": 7
+    }
+  ],
+  "noisy_of": "rv32_soc_bug_009",
+  "operator": "swap_case_branches",
+  "original_snippet": "\t\t\t\t\t\t\tlatched_is_lu: reg_out <= mem_rdata_word;\n\t\t\t\t\t\t\tlatched_is_lh: reg_out <= $signed(mem_rdata_word[15:0]);",
+  "tier": "noisy"
+}

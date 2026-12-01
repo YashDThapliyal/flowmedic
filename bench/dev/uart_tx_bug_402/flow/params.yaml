@@ -1,0 +1,6 @@
+# Build configuration read by the checks (see flowmedic/flow.py)
+top: uart_tx
+clock: clk
+reset: rst
+params: {}
+defines: {}

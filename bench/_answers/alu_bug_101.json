@@ -1,0 +1,22 @@
+{
+  "case_id": "alu_bug_101",
+  "category": "synth",
+  "description": "zero has a second, equivalent driver (~|result)",
+  "design": "alu",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "synth_only",
+  "line": 43,
+  "locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 43
+    }
+  ],
+  "mutated_snippet": "assign zero = (result == {WIDTH{1'b0}});\n    assign zero = ~|result;",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign zero = (result == {WIDTH{1'b0}});",
+  "tier": "hard"
+}

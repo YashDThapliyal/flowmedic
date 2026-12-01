@@ -1,0 +1,22 @@
+{
+  "case_id": "pwm_bug_121",
+  "category": "logic",
+  "description": "a new duty value is latched one cycle before the end of the period",
+  "design": "pwm",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "subtle_logic",
+  "line": 18,
+  "locations": [
+    {
+      "file": "rtl/pwm.v",
+      "line": 18
+    }
+  ],
+  "mutated_snippet": "wire last_cycle = (cnt == {WIDTH{1'b1}} - 1'b1);",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "wire last_cycle = (cnt == {WIDTH{1'b1}});",
+  "tier": "hard"
+}

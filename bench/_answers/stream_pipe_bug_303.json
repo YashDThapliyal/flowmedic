@@ -1,0 +1,163 @@
+{
+  "case_id": "stream_pipe_bug_303",
+  "category": "logic",
+  "description": "operands of `{1'b0, a} - {1'b0, b}` swapped",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "e2e",
+  "line": 31,
+  "mutated_snippet": "            OP_SUB: {carry, result} = {1'b0, b} - {1'b0, a};",
+  "noise_locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 18
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 60
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 28
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 14
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 31
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 13
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 46
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 61
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 16
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 17
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 7
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 8
+    },
+    {
+      "file": "rtl/counter.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 20
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 14
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 22
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/fifo.v",
+      "line": 23
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 19
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 40
+    },
+    {
+      "file": "rtl/stream_pipe.v",
+      "line": 30
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 11
+    }
+  ],
+  "noisy_of": "stream_pipe_bug_009",
+  "operator": "swap_operands",
+  "original_snippet": "            OP_SUB: {carry, result} = {1'b0, a} - {1'b0, b};",
+  "tier": "noisy"
+}

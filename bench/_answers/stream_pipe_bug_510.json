@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_510",
+  "category": "logic",
+  "description": "case branches OP_SHR and OP_SLT swapped",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "e2e_mutation",
+  "line": 36,
+  "mutated_snippet": "            OP_SHR: result = {{(WIDTH-1){1'b0}}, (a < b)};\n            OP_SLT: result = a >> b[SW-1:0];",
+  "operator": "swap_case_branches",
+  "original_snippet": "            OP_SHR: result = a >> b[SW-1:0];\n            OP_SLT: result = {{(WIDTH-1){1'b0}}, (a < b)};",
+  "tier": "e2e"
+}

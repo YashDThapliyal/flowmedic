@@ -1,0 +1,23 @@
+{
+  "case_id": "stream_pipe_bug_204",
+  "category": "flow",
+  "description": "filelist.f is missing rtl/alu.v",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "flow/filelist.f",
+  "kind": "flow",
+  "line": 1,
+  "locations": [
+    {
+      "file": "flow/filelist.f",
+      "line": 1
+    }
+  ],
+  "mutated_snippet": "",
+  "operator": "hard_flow",
+  "original_snippet": "rtl/alu.v\n",
+  "tier": "flow"
+}

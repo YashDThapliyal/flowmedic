@@ -1,0 +1,18 @@
+{
+  "action": "escalate",
+  "case_id": "alu_bug_401",
+  "category": "escalate",
+  "description": "the testbench's reference model computes set-less-than as <=",
+  "design": "alu",
+  "escalation": "testbench_bug",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "tb/alu_tb.v",
+  "kind": "testbench_bug",
+  "line": 65,
+  "mutated_snippet": "",
+  "operator": "escalate_testbench_bug",
+  "original_snippet": "",
+  "tier": "escalation"
+}

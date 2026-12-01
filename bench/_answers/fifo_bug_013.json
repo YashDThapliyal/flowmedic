@@ -1,0 +1,16 @@
+{
+  "case_id": "fifo_bug_013",
+  "category": "logic",
+  "description": "compared against DEPTH_V - 1 instead of DEPTH_V",
+  "design": "fifo",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 25,
+  "mutated_snippet": "    assign full  = (count == DEPTH_V - 1'b1);",
+  "operator": "off_by_one",
+  "original_snippet": "    assign full  = (count == DEPTH_V);",
+  "tier": "normal"
+}

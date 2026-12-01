@@ -1,0 +1,18 @@
+{
+  "case_id": "alu_bug_013",
+  "category": "lint",
+  "description": "missing `endcase`",
+  "design": "alu",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 40,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "        endcase",
+  "tier": "normal"
+}

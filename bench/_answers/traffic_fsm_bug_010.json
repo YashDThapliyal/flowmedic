@@ -1,0 +1,18 @@
+{
+  "case_id": "traffic_fsm_bug_010",
+  "category": "synth",
+  "description": "next_state uses itself instead of state (combinational loop)",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 32,
+  "mutated_snippet": "        next_state = next_state;",
+  "operator": "comb_loop",
+  "original_snippet": "        next_state = state;",
+  "tier": "normal"
+}

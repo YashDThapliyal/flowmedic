@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_507",
+  "category": "logic",
+  "description": "operands of `reg_op1 - reg_op2` swapped",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 1240,
+  "mutated_snippet": "\t\t\talu_add_sub = instr_sub ? reg_op2 - reg_op1 : reg_op1 + reg_op2;",
+  "operator": "swap_operands",
+  "original_snippet": "\t\t\talu_add_sub = instr_sub ? reg_op1 - reg_op2 : reg_op1 + reg_op2;",
+  "tier": "scale"
+}

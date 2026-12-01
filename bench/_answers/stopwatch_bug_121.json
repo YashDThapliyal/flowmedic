@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_121",
+  "category": "logic",
+  "description": "bcd_digit resets to 1 instead of 0, so the displayed time starts at 01 (or 11)",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/bcd_digit.v",
+  "kind": "cross_module",
+  "line": 18,
+  "locations": [
+    {
+      "file": "rtl/bcd_digit.v",
+      "line": 18
+    }
+  ],
+  "mutated_snippet": "            digit <= 4'd1;",
+  "operator": "hard_cross_module",
+  "original_snippet": "            digit <= 4'd0;",
+  "tier": "hard"
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "rv32_soc_bug_202",
+  "category": "flow",
+  "description": "synth.ys synthesizes picorv32 as the top instead of rv32_soc",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "lint"
+  ],
+  "file": "flow/synth.ys",
+  "kind": "flow",
+  "line": 3,
+  "locations": [
+    {
+      "file": "flow/synth.ys",
+      "line": 3
+    },
+    {
+      "file": "flow/synth.ys",
+      "line": 6
+    }
+  ],
+  "mutated_snippet": "hierarchy -check -top picorv32\n...\nsynth -top picorv32",
+  "operator": "hard_flow",
+  "original_snippet": "hierarchy -check -top rv32_soc\n...\nsynth -top rv32_soc",
+  "tier": "flow"
+}

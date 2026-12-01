@@ -1,0 +1,6 @@
+# Build configuration read by the checks (see flowmedic/flow.py)
+top: rv32_soc
+clock: clk
+reset: resetn
+params: {}
+defines: {}

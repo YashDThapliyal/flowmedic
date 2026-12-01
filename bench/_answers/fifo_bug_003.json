@@ -1,0 +1,16 @@
+{
+  "case_id": "fifo_bug_003",
+  "category": "logic",
+  "description": "`==` changed to `!=`",
+  "design": "fifo",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "normal",
+  "line": 25,
+  "mutated_snippet": "    assign full  = (count != DEPTH_V);",
+  "operator": "equality_op",
+  "original_snippet": "    assign full  = (count == DEPTH_V);",
+  "tier": "normal"
+}

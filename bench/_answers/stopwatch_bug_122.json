@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_122",
+  "category": "logic",
+  "description": "prescaler counts by two, so it never reaches LAST and the stopwatch never ticks",
+  "design": "stopwatch",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/prescaler.v",
+  "kind": "cross_module",
+  "line": 23,
+  "locations": [
+    {
+      "file": "rtl/prescaler.v",
+      "line": 23
+    }
+  ],
+  "mutated_snippet": "cnt <= (cnt == LAST) ? {W{1'b0}} : cnt + 2'd2;",
+  "operator": "hard_cross_module",
+  "original_snippet": "cnt <= (cnt == LAST) ? {W{1'b0}} : cnt + 1'b1;",
+  "tier": "hard"
+}

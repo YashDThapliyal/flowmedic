@@ -1,0 +1,16 @@
+{
+  "case_id": "stream_pipe_bug_518",
+  "category": "logic",
+  "description": "`+ 1` changed to `- 1`",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "e2e_mutation",
+  "line": 47,
+  "mutated_snippet": "            if (do_write && !do_read)      count <= count - 1'b1;",
+  "operator": "inc_dec",
+  "original_snippet": "            if (do_write && !do_read)      count <= count + 1'b1;",
+  "tier": "e2e"
+}

@@ -1,0 +1,21 @@
+{
+  "action": "fix",
+  "case_id": "counter_bug_405",
+  "category": "lint",
+  "control_of": "counter_bug_008",
+  "description": "missing `end`",
+  "design": "counter",
+  "escalation": null,
+  "failing_checks": [
+    "lint",
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/counter.v",
+  "kind": "real_bug",
+  "line": 33,
+  "mutated_snippet": "",
+  "operator": "remove_end",
+  "original_snippet": "        end",
+  "tier": "escalation"
+}

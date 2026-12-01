@@ -1,0 +1,22 @@
+{
+  "case_id": "stopwatch_bug_101",
+  "category": "synth",
+  "description": "prescaler tick has a second, equivalent driver",
+  "design": "stopwatch",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/prescaler.v",
+  "kind": "synth_only",
+  "line": 17,
+  "locations": [
+    {
+      "file": "rtl/prescaler.v",
+      "line": 17
+    }
+  ],
+  "mutated_snippet": "assign tick = en && (cnt == LAST);\n    assign tick = en & (cnt == LAST);",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign tick = en && (cnt == LAST);",
+  "tier": "hard"
+}

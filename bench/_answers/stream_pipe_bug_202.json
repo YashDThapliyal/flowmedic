@@ -1,0 +1,22 @@
+{
+  "case_id": "stream_pipe_bug_202",
+  "category": "flow",
+  "description": "params.yaml overrides FIFO_DEPTH to 3 (the FIFO needs a power of two)",
+  "design": "stream_pipe",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "flow/params.yaml",
+  "kind": "flow",
+  "line": 6,
+  "locations": [
+    {
+      "file": "flow/params.yaml",
+      "line": 6
+    }
+  ],
+  "mutated_snippet": "  FIFO_DEPTH: 3",
+  "operator": "hard_flow",
+  "original_snippet": "  FIFO_DEPTH: 4",
+  "tier": "flow"
+}

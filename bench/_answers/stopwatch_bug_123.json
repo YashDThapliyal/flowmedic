@@ -1,0 +1,27 @@
+{
+  "case_id": "stopwatch_bug_123",
+  "category": "logic",
+  "description": "clear no longer restarts the stopwatch, and the tens digit counts prescaler ticks",
+  "design": "stopwatch",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/stopwatch.v",
+  "kind": "two_site",
+  "line": 15,
+  "locations": [
+    {
+      "file": "rtl/stopwatch.v",
+      "line": 15
+    },
+    {
+      "file": "rtl/stopwatch.v",
+      "line": 24
+    }
+  ],
+  "mutated_snippet": "wire restart = rst;\n...\n.inc(tick)",
+  "operator": "hard_two_site",
+  "original_snippet": "wire restart = rst || clear;\n...\n.inc(ones_carry)",
+  "tier": "hard"
+}

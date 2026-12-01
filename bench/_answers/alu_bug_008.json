@@ -1,0 +1,16 @@
+{
+  "case_id": "alu_bug_008",
+  "category": "logic",
+  "description": "case branches OP_ADD and OP_SUB swapped",
+  "design": "alu",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "normal",
+  "line": 30,
+  "mutated_snippet": "            OP_ADD: {carry, result} = {1'b0, a} - {1'b0, b};\n            OP_SUB: {carry, result} = {1'b0, a} + {1'b0, b};",
+  "operator": "swap_case_branches",
+  "original_snippet": "            OP_ADD: {carry, result} = {1'b0, a} + {1'b0, b};\n            OP_SUB: {carry, result} = {1'b0, a} - {1'b0, b};",
+  "tier": "normal"
+}

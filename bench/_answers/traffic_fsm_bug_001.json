@@ -1,0 +1,17 @@
+{
+  "case_id": "traffic_fsm_bug_001",
+  "category": "lint",
+  "description": "signal state misspelled as satte",
+  "design": "traffic_fsm",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/traffic_fsm.v",
+  "kind": "normal",
+  "line": 48,
+  "mutated_snippet": "            satte <= next_state;",
+  "operator": "misspell_signal",
+  "original_snippet": "            state <= next_state;",
+  "tier": "normal"
+}

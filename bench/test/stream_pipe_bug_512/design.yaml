@@ -1,0 +1,6 @@
+name: stream_pipe
+top: stream_pipe
+tb_top: stream_pipe_tb
+rtl: [rtl/sp_defs.v, rtl/fifo.v, rtl/counter.v, rtl/alu.v, rtl/stream_pipe.v]
+tb: [tb/stream_pipe_tb.v]
+tests: [single_bytes, burst, backpressure, long_stream, reset_mid_stream]

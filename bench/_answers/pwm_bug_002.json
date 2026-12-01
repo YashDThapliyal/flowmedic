@@ -1,0 +1,17 @@
+{
+  "case_id": "pwm_bug_002",
+  "category": "synth",
+  "description": "pwm_out has a second driver: a leftover tie-off",
+  "design": "pwm",
+  "failing_checks": [
+    "sim",
+    "synth"
+  ],
+  "file": "rtl/pwm.v",
+  "kind": "normal",
+  "line": 34,
+  "mutated_snippet": "    assign pwm_out = '0;",
+  "operator": "leftover_tieoff",
+  "original_snippet": "",
+  "tier": "normal"
+}

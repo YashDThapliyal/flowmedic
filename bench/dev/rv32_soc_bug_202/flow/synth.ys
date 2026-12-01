@@ -1,0 +1,8 @@
+# Yosys synthesis script for the synth check
+read_verilog -sv rtl/picorv32.v rtl/soc_ram.v rtl/soc_io.v rtl/rv32_soc.v
+hierarchy -check -top picorv32
+proc
+check -assert
+synth -top picorv32
+check -assert
+stat

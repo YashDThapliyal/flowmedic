@@ -1,0 +1,16 @@
+{
+  "case_id": "rv32_soc_bug_516",
+  "category": "logic",
+  "description": "case branches 1'b0 and 1'b1 swapped",
+  "design": "rv32_soc",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/picorv32.v",
+  "kind": "scale_mutation",
+  "line": 413,
+  "mutated_snippet": "\t\t\t\t\t1'b0: mem_rdata_word = {16'b0, mem_rdata[31:16]};\n\t\t\t\t\t1'b1: mem_rdata_word = {16'b0, mem_rdata[15: 0]};",
+  "operator": "swap_case_branches",
+  "original_snippet": "\t\t\t\t\t1'b0: mem_rdata_word = {16'b0, mem_rdata[15: 0]};\n\t\t\t\t\t1'b1: mem_rdata_word = {16'b0, mem_rdata[31:16]};",
+  "tier": "scale"
+}

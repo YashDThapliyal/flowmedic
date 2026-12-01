@@ -1,0 +1,17 @@
+{
+  "case_id": "uart_tx_bug_011",
+  "category": "logic",
+  "description": "blocking `=` instead of `<=` for clk_cnt in a clocked block",
+  "design": "uart_tx",
+  "failing_checks": [
+    "lint",
+    "sim"
+  ],
+  "file": "rtl/uart_tx.v",
+  "kind": "normal",
+  "line": 42,
+  "mutated_snippet": "            clk_cnt = bit_end ? {CW{1'b0}} : clk_cnt + 1'b1;",
+  "operator": "blocking_assign",
+  "original_snippet": "            clk_cnt <= bit_end ? {CW{1'b0}} : clk_cnt + 1'b1;",
+  "tier": "normal"
+}

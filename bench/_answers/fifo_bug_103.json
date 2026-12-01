@@ -1,0 +1,22 @@
+{
+  "case_id": "fifo_bug_103",
+  "category": "synth",
+  "description": "full has a second, equivalent driver (count[AW]) left from a refactor",
+  "design": "fifo",
+  "failing_checks": [
+    "synth"
+  ],
+  "file": "rtl/fifo.v",
+  "kind": "synth_only",
+  "line": 25,
+  "locations": [
+    {
+      "file": "rtl/fifo.v",
+      "line": 25
+    }
+  ],
+  "mutated_snippet": "assign full  = (count == DEPTH_V);\n    assign full  = count[AW];",
+  "operator": "hard_synth_only",
+  "original_snippet": "assign full  = (count == DEPTH_V);",
+  "tier": "hard"
+}

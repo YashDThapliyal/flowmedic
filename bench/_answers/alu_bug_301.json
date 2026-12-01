@@ -1,0 +1,53 @@
+{
+  "case_id": "alu_bug_301",
+  "category": "logic",
+  "description": "SHL masks the shift amount with b[1:0] instead of b[SW-1:0], so shifts of 4..7 are wrong",
+  "design": "alu",
+  "failing_checks": [
+    "sim"
+  ],
+  "file": "rtl/alu.v",
+  "kind": "hard",
+  "line": 35,
+  "locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 35
+    }
+  ],
+  "mutated_snippet": "OP_SHL: result = a << b[1:0];",
+  "noise_locations": [
+    {
+      "file": "rtl/alu.v",
+      "line": 1
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 10
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 11
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 9
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 7
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 12
+    },
+    {
+      "file": "rtl/alu.v",
+      "line": 8
+    }
+  ],
+  "noisy_of": "alu_bug_103",
+  "operator": "hard_subtle_logic",
+  "original_snippet": "OP_SHL: result = a << b[SW-1:0];",
+  "tier": "noisy"
+}
