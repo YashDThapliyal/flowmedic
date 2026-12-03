@@ -1,6 +1,13 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner/banner-dark.png">
+  <img alt="FlowMedic: an agent that debugs failing RTL simulations, with an engineer in the loop" src="docs/banner/banner-light.png">
+</picture>
+
 # FlowMedic
 
 **An AI agent that debugs failed chip-design runs, with an engineer in the loop, plus a benchmark that measures how reliable it is.**
+
+▶️ **[Watch the demo video](https://youtu.be/P7oAVf2FQ7Q)** (1 min): a real recorded run on the 3.2k-line PicoRV32 SoC, from the failing test to a two-line fix that passes every visible check, then the benchmark results.
 
 When lint, simulation, or synthesis fails on a Verilog design, FlowMedic runs the real EDA tools (Verilator, Icarus Verilog, Yosys), plans an investigation, calls tools to test its hypotheses, and states a root cause with evidence and a confidence level. It then proposes a minimal fix as a diff. An engineer approves or rejects it; on approval the fix lands on a Git branch (`flowmedic/fix-<case>`) and every check is rerun. A 249-case bug benchmark (seven tiers) with hidden ground truth measures fix rate, root-cause accuracy, hallucinated confidence, and cost per bug, against a one-shot baseline and ablations.
 

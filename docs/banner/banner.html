@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- README banner: Pip (the UI's chip avatar), the name, and one line. Render with docs/banner/render.mjs.
+     ?theme=dark switches colors. The waveform is decorative: a clock and a data bus with one bad cycle. -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --bg: #FBFBFD; --t1: #1D1D1F; --t2: #6E6E73; --line: #D2D2D7; --acc: #0071E3; --bad: #C4291F; --ok: #1D7634;
+    --pin: #A1A1A6; --body: #1D1D1F; --die: #2C2C2E; --face: #F5F5F7;
+  }
+  .dark {
+    --bg: #0B0B0C; --t1: #F5F5F7; --t2: #A1A1A6; --line: #3A3A3C; --acc: #2997FF; --bad: #FF6961; --ok: #30D158;
+    --pin: #8E8E93; --body: #2C2C2E; --die: #3A3A3C; --face: #F5F5F7;
+  }
+  html, body { margin: 0; }
+  body { width: 1280px; height: 320px; background: var(--bg); overflow: hidden;
+         font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; color: var(--t1); }
+  .wrap { position: relative; height: 100%; display: flex; align-items: center; gap: 36px; padding-left: 96px; }
+  .name { font-size: 92px; font-weight: 700; letter-spacing: -0.045em; line-height: 1; }
+  .line { margin-top: 18px; font-size: 26px; font-weight: 500; letter-spacing: -0.015em; color: var(--t2); }
+  .line b { color: var(--t1); font-weight: 600; }
+  .wave { position: absolute; right: 64px; top: 78px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <svg width="168" height="168" viewBox="0 0 64 64" aria-hidden="true">
+    <g fill="var(--pin)">
+      <rect x="20.5" y="8" width="3" height="6" rx="1"/><rect x="27.5" y="8" width="3" height="6" rx="1"/>
+      <rect x="34.5" y="8" width="3" height="6" rx="1"/><rect x="41.5" y="8" width="3" height="6" rx="1"/>
+      <rect x="50" y="20.5" width="6" height="3" rx="1"/><rect x="50" y="27.5" width="6" height="3" rx="1"/>
+      <rect x="50" y="34.5" width="6" height="3" rx="1"/><rect x="50" y="41.5" width="6" height="3" rx="1"/>
+      <rect x="41.5" y="50" width="3" height="6" rx="1"/><rect x="34.5" y="50" width="3" height="6" rx="1"/>
+      <rect x="27.5" y="50" width="3" height="6" rx="1"/><rect x="20.5" y="50" width="3" height="6" rx="1"/>
+      <rect x="8" y="41.5" width="6" height="3" rx="1"/><rect x="8" y="34.5" width="6" height="3" rx="1"/>
+      <rect x="8" y="27.5" width="6" height="3" rx="1"/><rect x="8" y="20.5" width="6" height="3" rx="1"/>
+    </g>
+    <rect x="14" y="14" width="36" height="36" rx="7" fill="var(--body)"/>
+    <rect x="19" y="19" width="26" height="26" rx="4" fill="var(--die)"/>
+    <circle cx="20" cy="20" r="1.2" fill="var(--pin)"/>
+    <circle cx="27" cy="30" r="2.5" fill="var(--face)"/>
+    <circle cx="37" cy="30" r="2.5" fill="var(--face)"/>
+    <path d="M27 37 Q32 40 37 37" fill="none" stroke="var(--face)" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  <div>
+    <div class="name">FlowMedic</div>
+    <div class="line">An agent that <b>debugs failing RTL simulations</b>,<br>with an engineer in the loop.</div>
+  </div>
+
+  <svg class="wave" width="300" height="164" viewBox="0 0 300 164" aria-hidden="true" fill="none" stroke-width="2.5" stroke-linejoin="round">
+    <!-- clk -->
+    <path stroke="var(--line)" d="M0 28 H15 V4 H37.5 V28 H60 V4 H82.5 V28 H105 V4 H127.5 V28 H150 V4 H172.5 V28 H195 V4 H217.5 V28 H240 V4 H262.5 V28 H285 V4 H300"/>
+    <!-- data bus: expected, then the bad cycle, then fixed -->
+    <path stroke="var(--line)" d="M0 62 H96 L105 80 H186 L195 62 H300 M0 80 H96 L105 62 H186 L195 80 H300"/>
+    <rect x="105" y="56" width="90" height="30" rx="3" fill="var(--bad)" opacity="0.12" stroke="none"/>
+    <path stroke="var(--bad)" d="M105 62 H186 L195 80 M105 80 H186 L195 62" />
+    <!-- with fix -->
+    <path stroke="var(--line)" d="M0 128 H96 L105 146 H186 L195 128 H300 M0 146 H96 L105 128 H186 L195 146 H300"/>
+    <path stroke="var(--ok)" d="M105 128 H186 L195 146 M105 146 H186 L195 128" />
+    <line x1="105" y1="0" x2="105" y2="164" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="3 4"/>
+  </svg>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("theme") === "dark") document.documentElement.classList.add("dark");
+</script>
+</body>
+</html>
