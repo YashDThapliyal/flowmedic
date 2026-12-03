@@ -61,7 +61,12 @@ export function CaseView() {
     let t: number | undefined;
     const bump = () => { window.clearTimeout(t); t = window.setTimeout(reload, 400); };
     es.onmessage = bump;
-    es.addEventListener("state", bump);
+    let awaiting: boolean | null = null;        // the server repeats its state every 0.5 s; reload only on a change
+    es.addEventListener("state", (e) => {
+      const next = Boolean((JSON.parse((e as MessageEvent).data) as { awaiting_review?: boolean }).awaiting_review);
+      if (awaiting !== null && next !== awaiting) bump();
+      awaiting = next;
+    });
     return () => { es.close(); window.clearTimeout(t); };
   }, [view?.live, runId, reload]);
 

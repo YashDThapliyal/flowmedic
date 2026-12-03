@@ -89,6 +89,31 @@ test("02 investigation: replays are read-only; Approve Fix stays disabled with t
   await noSeriousA11yIssues(page);
 });
 
+test("02 investigation: a run waiting for review stays on screen; its status stream does not reload it in a loop", async ({ page }) => {
+  // Present a recorded run as a live one paused at review, with a stream that replays events and repeats its state.
+  let loads = 0;
+  await page.route(`**/api/runs/${DEMO_HARD}`, async (route) => {
+    loads++;
+    const res = await route.fetch();
+    await route.fulfill({ response: res, json: { ...(await res.json()), live: true, awaiting_review: true } });
+  });
+  const state = 'event: state\ndata: {"awaiting_review": true}\n\n';
+  await page.route(`**/api/runs/${DEMO_HARD}/stream`, (route) => route.fulfill({
+    contentType: "text/event-stream", body: 'data: {"type": "info", "t": 0, "text": "replayed"}\n\n' + state.repeat(6) }));
+  await page.goto(`/run/${DEMO_HARD}?tab=evidence`);
+  const title = page.getByRole("heading", { level: 2, name: /swap MULHSU and MULHU/ });
+  await expect(title).toBeVisible();
+  await page.evaluate(() => {          // count frames where the run's view is gone (the visible flicker)
+    const w = window as unknown as { blanks: number };
+    w.blanks = 0;
+    new MutationObserver(() => { if (!document.querySelector("h2.t-headline")) w.blanks++; }).observe(document.body, { subtree: true, childList: true });
+  });
+  const before = loads;
+  await page.waitForTimeout(3000);
+  expect(await page.evaluate(() => (window as unknown as { blanks: number }).blanks)).toBe(0);
+  expect(loads - before).toBeLessThanOrEqual(2);       // at most the reconnect's single reload, not one every 0.5 s
+});
+
 test("03 waveform + source: focus layout, first wrong value, With Fix keeps the line, transitions offer Go to driver", async ({ page }) => {
   await page.goto(`/run/${DEMO_HARD}?ev=2`);
   await page.getByRole("button", { name: "Open in Waveform" }).click();
